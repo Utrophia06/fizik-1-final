@@ -1,0 +1,1199 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0c0c0d">
+<meta name="description" content="Fizik I finali için 5 deney, 30 çözümlü deney sorusu, 9 kısa konu tekrarı ve 5 klasik deneme.">
+<title>Fizik I • Final çalışma defteri</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#0c0c0d;--surface:#151515;--line:#2d2b29;--ink:#f8f3e9;--dim:#b5b1ac;--fire:#ff752d;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Segoe UI",system-ui,sans-serif}
+header>div,main,footer{width:min(1120px,91%);margin:auto}
+header{border-bottom:1px solid #272625}
+header>div,.brand,nav,.row,.item,.tools{display:flex;align-items:center}
+header>div,.row{justify-content:space-between;gap:12px}
+header>div{min-height:72px}.brand{font-size:20px;font-weight:750;letter-spacing:-.8px;gap:12px}
+.mark{width:30px;height:25px;transform:skew(-19deg);background:repeating-linear-gradient(90deg,var(--fire) 0 7px,transparent 7px 11px);margin-left:4px}
+nav{gap:30px;font-size:14px;font-weight:600;color:var(--dim)}nav a{position:relative;padding:12px 0}nav .on,nav a:hover{color:var(--fire)}nav .on:after{content:"";display:block;height:2px;background:var(--fire);position:absolute;bottom:3px;left:0;width:100%}
+a,button,summary{color:inherit;text-decoration:none;cursor:pointer}button{font:inherit;border:1px solid #413c38;background:transparent;color:inherit;border-radius:9px;padding:9px 16px;font-weight:600}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #ffac75;outline-offset:3px}
+main{padding:30px 0 54px}footer{padding:20px 0 30px;border-top:1px solid var(--line);font-size:13px}footer,small,.narrow>p{color:var(--dim)}
+h1,h2,h3,p{margin:0}h1,h2{font-weight:730;line-height:1.18;letter-spacing:-.04em}h1{font-size:clamp(29px,4vw,44px);margin:15px 0 21px}h2{font-size:24px}h3{font-size:18px;line-height:1.55;font-weight:600;margin:12px 0 20px}
+.hero{position:relative;isolation:isolate;border:1px solid #382d26;border-radius:18px;overflow:hidden;background:#111112;padding:40px 4.3% 42px}
+.hero>div{position:relative;z-index:2;pointer-events:none}.hero a{pointer-events:auto}.art{position:absolute;right:0;bottom:0;width:67%;height:100%;z-index:-1}
+.pill,.tag,.grid .row small,.week .num,.paper .arr{font:600 12px/1.4 var(--mono);letter-spacing:1px}
+.pill,.tag,.arr,.num,.back,summary,.toc a,.up,.hero em,.narrow .tag{color:var(--fire)}
+.pill{display:flex;align-items:center;gap:10px;letter-spacing:2px}.pill:before{content:"";width:23px;height:2px;background:var(--fire)}
+.hero h1{font-family:"Arial Black","Segoe UI",Arial,sans-serif;font-size:clamp(48px,5.8vw,75px);font-style:italic;letter-spacing:-.058em;line-height:1.14;font-weight:950;margin:10px 0 14px}.hero p{color:#d2cdc6;max-width:430px;line-height:1.55}
+.cta,.finish{display:inline-block;background:var(--fire);color:#170d07;font-weight:750;border:0;border-radius:8px;font-size:15px;padding:12px 20px}.cta{margin-top:24px}.secondary{margin-left:22px;font-weight:600;font-size:15px}.secondary:hover{color:var(--fire)}.cta:hover,.finish:hover{background:#ff9a58}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:5%;margin-top:34px}.row{flex-wrap:wrap}.grid .row{margin-bottom:16px}.grid .row small{letter-spacing:.2px;font-weight:400}
+.item{gap:18px;transition:background .18s,border-color .18s}.grow{flex:1;min-width:0}.item b,.item small{display:block}.item b{line-height:1.4;font-weight:600}.item small{margin-top:3px}
+.paper,.box,article,.tools,.toc{background:var(--surface);border:1px solid var(--line);border-radius:13px}
+.paper{padding:19px 22px;margin-bottom:12px}.paper .num{font:italic 900 30px/1 Arial,sans-serif;letter-spacing:-1.7px;padding-right:18px;border-right:1px solid #38322e}.paper .arr{letter-spacing:.25px;font-size:13px}
+.week{border-bottom:1px solid var(--line);padding:15px 6px}.week .num{font-size:14px}.week .arr{color:#a5a09b;font-size:19px;line-height:1.2}
+.item:hover{background:#211a15;border-color:#a35022}.item:hover .arr{color:#ffa368}
+.bar{height:4px;background:#38332f;margin-top:9px;border-radius:5px;overflow:hidden}.bar i{height:100%;display:block;background:var(--fire)}
+.narrow{max-width:830px;margin:auto}.narrow>h1,.lesson h1{color:var(--ink)}.box,article,.toc{padding:clamp(19px,3vw,32px);margin:18px 0;overflow-wrap:anywhere;scroll-margin:18px}
+.guide{font-size:15px}.guide>b{font-size:18px}.box p{margin:14px 0;color:#e0ddd8}.back,summary{font-weight:600}.back:hover,.back a:hover,.toc a:hover,.up:hover,summary:hover{text-decoration:underline}
+.toc{background:linear-gradient(120deg,#221811,#161515);border-color:#443023}.toc a{display:block;padding:5px 0}.toc b{display:block;margin-bottom:8px}
+.lesson h2{font-size:clamp(20px,2vw,24px);margin-bottom:14px}.lesson p{max-width:72ch;line-height:1.82}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15px;margin:18px 0}th,td{padding:12px 14px;vertical-align:top;text-align:left;border-bottom:1px solid #383532}th{background:#302118;color:#ffab76}tr:nth-child(odd){background:#1c1c1d}tr>:first-child{width:36%;font-weight:600}
+aside,pre{padding:16px 18px;border-radius:7px;background:#251b14;margin:18px 0;border-left:3px solid var(--fire);color:#ffe1ca}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:italic 17px/1.7 Georgia,serif;background:#0f0f0f;color:#eee7df}
+details{margin-top:15px;padding-top:12px;border-top:1px solid var(--line)}.up{font-size:14px}
+.tools{position:sticky;top:8px;z-index:3;gap:12px;padding:14px 18px;margin:20px 0 15px;box-shadow:0 6px 26px #0008;background:#1b1a19;border-color:#423e39}
+.tools button{font-size:14px;padding:9px 13px}.jump{display:flex;gap:6px;flex-wrap:wrap}.jump a{font:14px/34px var(--mono);border:1px solid #3d3935;text-align:center;min-width:34px;border-radius:7px}.jump a:hover,#reset:hover{border-color:var(--fire)}
+article{scroll-margin-top:110px}.opt{width:100%;display:flex;text-align:left;gap:15px;align-items:baseline;font-weight:400;margin-top:9px;padding:12px 16px;background:#111}.opt b{font-family:var(--mono);color:#c0b8af}.opt:hover:not(:disabled){border-color:var(--fire)}.opt:disabled{opacity:1;cursor:default}.opt span{min-width:0}
+.picked,.opt.picked,.jump .picked{background:#392214;color:#ffb077;border-color:var(--fire)}.opt.picked b{color:var(--fire)}
+.good,.jump .good{background:#112b20;color:#93edbf;border-color:#388964}.bad,.jump .bad{background:#381917;color:#ffaba1;border-color:#b15d55}.opt.good b,.opt.bad b{color:inherit}
+.hint{background:#2d241d;color:#ffd3ad}.feedback{padding:16px;border-radius:9px;margin-top:16px}.source{font-size:13px;border-top:1px solid #ffffff29;margin-top:14px;padding-top:12px}.row.back{margin-top:24px}
+@media(max-width:940px){.art{right:-5%;width:70%;height:auto;mask-image:linear-gradient(transparent,#000 13%)}.hero p{max-width:375px}.grid{gap:3%}.paper{padding:17px 14px;gap:13px}}
+@media(max-width:760px){.grid{display:block;margin-top:26px}.grid section+section{margin-top:30px}.hero{padding:28px 5% 30px}.art{right:-5%;width:75%;height:auto;opacity:.85}.hero p{max-width:55%}nav{gap:17px}.paper .num{font-size:26px}.tools{flex-wrap:wrap;gap:9px}.tools .grow{flex-basis:100%}article{scroll-margin-top:155px}}
+@media(max-width:590px){header>div{min-height:63px;gap:8px;flex-wrap:wrap}.brand{font-size:17px;gap:8px}.mark{width:22px;height:19px;background:repeating-linear-gradient(90deg,var(--fire) 0 5px,transparent 5px 8px)}nav{gap:13px;font-size:12px}main{padding-top:17px}.hero{padding:24px 19px 94px}.hero h1{font-size:clamp(32px,9.8vw,51px)}.hero p{max-width:93%;font-size:14px}.pill{font-size:10px}.art{width:100%;height:auto;max-height:187px;right:0;opacity:1;mask-image:linear-gradient(transparent,#000 52%)}.cta,.secondary{font-size:13px}.cta{padding:10px 13px;margin-top:17px}.secondary{margin-left:11px}.grid h2{font-size:21px}.grid .row small{font-size:11px}.week{font-size:15px;gap:11px}.paper .num{font-size:23px;padding-right:11px}.paper .arr{font-size:12px}.paper small{font-size:12px}.tools{font-size:14px;padding:12px}.tools .finish{flex:1}.lesson th,.lesson td{font-size:14px;padding:8px}.opt{padding:10px;gap:10px}h3{font-size:17px}.back{font-size:14px}}
+@media(max-width:365px){nav{gap:9px;font-size:11px}.hero{padding-inline:14px}.brand{font-size:15px}.item{gap:9px}.paper{padding:14px 10px}}.badge{display:inline-block;margin-left:9px;vertical-align:middle;color:#ff9b62;background:#3d2417;border-radius:5px;font:600 11px/1.7 var(--mono);padding:0 7px;letter-spacing:.4px}.paper.focus{border-color:#754226;background:linear-gradient(110deg,#261b15,#141414 80%)}.dashboard{margin:auto;max-width:970px}.dashboard select{font:inherit;font-size:15px;background:#191918;border:1px solid #514235;color:var(--ink);padding:10px 14px;border-radius:9px}.dashgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.dashgrid .box{margin:8px 0 0}.dashboard h2{font-size:21px}.summary{display:flex;flex-direction:column;justify-content:space-between;gap:18px}.split{display:flex;align-items:center;gap:9%}.donut{width:48%;max-width:172px;aspect-ratio:1;background:conic-gradient(#ffa061 var(--d),#e06578 var(--d) var(--y),#605f63 var(--y));border-radius:50%;display:grid;place-items:center}.donut>div{border-radius:50%;background:var(--surface);width:85%;aspect-ratio:1;display:grid;place-content:center;text-align:center}.donut strong{font:bold 34px/1.2 Arial;letter-spacing:-1.8px}.legend{flex:1}.legend p{display:flex;align-items:center;gap:8px;margin:8px 0}.legend p:before{content:'';background:#ffa061;height:9px;width:9px;border-radius:50%}.legend p:nth-child(2):before{background:#e06578}.legend p:nth-child(3):before{background:#838286}.legend b{margin-left:auto}.result h2{margin-bottom:12px}.resultLine{display:flex;align-items:center;gap:14px;padding:6px 0;font:14px/1.6 var(--mono)}.resultLine:hover,.topics strong{color:var(--fire)}.resultLine span{width:75px;text-align:right}.track{flex:1;height:7px;overflow:hidden;background:#383431;border-radius:8px}.track i{background:var(--fire);height:100%;display:block;border-radius:inherit}.targets{display:flex;gap:9px;flex-wrap:wrap}.targets button{background:#2e1d14;color:#ffae7d;border-color:#784128;font-size:14px;text-align:left}.targets button:hover{border-color:var(--fire)}.topics summary{color:var(--ink)}.topics summary:hover{text-decoration:none;color:#ff994f}.topics strong{float:right}.topics .track{margin:10px 0 3px}.topics small{font-weight:400}.topics details{scroll-margin-top:20px;padding:14px 0 0}.mistake{background:#0f0e0d;padding:16px;border-radius:9px;margin:10px 0}.mistake div{margin:6px 0}.mistake a{margin-right:16px;font-size:14px}.muted{color:var(--dim);font-size:14px;margin:9px 0}.shortcut{display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line);gap:15px}.shortcut a{font-size:15px}.grid{row-gap:14px}.tools .back{font-size:14px}.tools{flex-wrap:wrap}
+@media(max-width:780px){.dashgrid{grid-template-columns:1fr;gap:7px}.dashboard select{width:100%;margin-bottom:8px}.dashboard .row{gap:0}.dashboard h1{margin-bottom:12px}.shortcut{flex-wrap:wrap;gap:7px}}
+@media(max-width:620px){header>div{display:block;padding:12px 0 5px}nav{justify-content:space-between;gap:4px;font-size:13px}.brand{width:max-content}nav a{padding-bottom:9px}.badge{display:block;margin:5px 0;width:max-content}.paper.focus{padding-block:12px}.donut strong{font-size:27px}.topicLabel{font-size:15px}.shortcut a{font-size:14px}.targets button{width:100%}}
+@media(max-width:365px){nav{font-size:12px}.legend p{font-size:14px}.topicLabel{font-size:14px}.dashboard .box{padding:14px}}.mini{display:grid;grid-template-columns:1.1fr 1fr 1.6fr auto;align-items:center;gap:20px;margin-top:18px;padding:17px 24px;border:1px solid #38332e;border-radius:14px;background:linear-gradient(110deg,#201813,#151515 32%);line-height:1.35}.mini:hover{border-color:#9d522a}.mini small,.mini b{display:block}.mini b{font-size:17px;letter-spacing:-.4px;margin-top:3px}.miniRate{display:flex;align-items:center;gap:15px}.miniRate i{width:48px;height:48px;flex:none;border-radius:50%;background:radial-gradient(closest-side,#1a1614 77%,transparent 80%),conic-gradient(var(--fire) var(--amount),#433932 0)}.miniRate b{font-size:23px;line-height:1.1}.miniLink{font-size:14px;color:var(--fire);font-weight:650}.mini+.grid{margin-top:25px}.picks{font-size:14px;color:var(--dim)}.picks a{margin-left:9px}
+@media(max-width:850px){.mini{padding:15px;gap:12px;grid-template-columns:1fr auto}.mini>span:nth-child(2){text-align:right}.miniFocus,.miniLink{border-top:1px solid var(--line);padding-top:10px;align-self:stretch}.miniLink{display:flex;align-items:center;justify-content:flex-end}.mini b{font-size:15px}.miniRate b{font-size:19px}.miniRate{gap:10px}.miniRate i{height:40px;width:40px}.mini small{font-size:12px}.miniLink{font-size:13px}}
+@media(max-width:400px){.mini{padding:12px;gap:9px}.mini b{font-size:14px}.miniRate b{font-size:18px}.picks{font-size:12px}.picks a{margin-left:6px}}
+:root{--sub:var(--dim)}
+main{min-height:70vh}
+nav{flex-wrap:wrap}
+nav a{display:inline-block}
+.hero p{max-width:min(45%,400px)}
+.hero h1{font-size:clamp(44px,5.3vw,70px)}
+em{font-style:inherit}
+.box p,article p{line-height:1.75}
+article p{margin:10px 0 16px}
+article h2{font-size:21px;margin-top:6px}
+ol{padding-left:22px}
+li{padding:3px 0 6px 4px}
+li::marker{color:#ff985e;font-weight:700}
+.box summary,article summary{padding:6px 0}
+.tableWrap{overflow:auto}
+.tableWrap table{table-layout:auto;font-variant-numeric:tabular-nums}
+.tableWrap tr>:first-child{width:auto}
+.tableWrap th,.tableWrap td{white-space:nowrap;text-align:center;padding:9px 7px}
+.plots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:12px}
+figure{background:#111;border:1px solid var(--line);border-radius:10px;margin:0;padding:12px;color:#ff934f}
+figure svg{display:block;width:100%;max-width:360px;margin:auto}
+figure text{font:13px system-ui;fill:var(--ink)}
+figcaption{color:var(--dim);font-size:14px}
+.targets button[aria-pressed=true],.targets button.good{background:#103123;border-color:#4b9872;color:#95f8bb}
+.targets button[data-grade="again"][aria-pressed=true],.targets button.bad{background:#431d16;border-color:#b85444;color:#ffc1aa}
+.targets{margin-top:14px}
+button,summary{min-height:42px}
+.tag{letter-spacing:.45px}
+.jump a{display:block}
+.tools{justify-content:space-between}
+.tools .jump{flex-wrap:nowrap}
+.tools span{font-size:14px}
+.actions{display:flex;gap:18px;align-items:baseline;flex-wrap:wrap}
+.actions .secondary{margin:0}
+.questionLink{display:block;margin-top:8px}
+.sectionEnd{margin:24px 0}
+section[id],.box[id]{scroll-margin:16px}
+@media(max-width:760px){header>div{flex-direction:column;align-items:flex-start;gap:2px;padding-top:12px}nav{width:100%;justify-content:space-between;gap:6px}nav a{font-size:clamp(11px,2.7vw,14px)}.hero p{max-width:65%}}
+@media(max-width:590px){.hero{padding-bottom:125px}.hero h1{font-size:clamp(32px,9.6vw,51px)}.hero p{max-width:100%}.hero .art{max-height:150px;right:0;width:100%;mask-image:linear-gradient(transparent,#000 40%)}.actions{gap:10px}.tools{gap:5px}.tableWrap th,.tableWrap td{font-size:13px;padding:7px 4px}.targets button{padding:9px 12px}.box,article{padding:16px}.miniLink{text-align:right}}
+@media(max-width:370px){nav{font-size:11px;gap:4px}.actions .secondary{display:block}.hero{padding-inline:14px}.paper .arr{display:none}.tableWrap th,.tableWrap td{font-size:12px}}
+</style>
+</head>
+<body>
+<header><div>
+<a class="brand" href="#/"><span class="mark" aria-hidden="true"></span>Fizik I</a>
+<nav aria-label="Ana menü">
+<a href="#/">Ana sayfa</a><a href="#/deneyler">Deneyler</a><a href="#/konular">Kısa tekrar</a><a href="#/denemeler">Denemeler</a><a href="#/performans">Performans</a>
+</nav></div></header>
+<main id="app"></main>
+<footer>Fizik I · Bağımsız çalışma defteri · <a class="back" href="#/kaynaklar">Kaynaklar ve sınav formatı ↗</a><br><span id="storage">İlerlemen bu tarayıcıda saklanır.</span></footer>
+<script>
+const labs = [
+  {
+    "title": "Tek boyutta hareket",
+    "hint": "İzlerden hıza, hızdan ivmeye",
+    "page": 12,
+    "setup": "Hava yastığı sürtünmeyi azaltır. Bir ayağı h kadar kaldırılan masada disk aşağı kayar. Hareket boyunca +x seç. Eğik uzunluk d ise sin φ = h/d. Ağırlığın masa boyunca bileşeni mg sin φ olduğundan m sadeleşir.",
+    "law": "a(teorik) = g h/d   ·   vₙ ≈ (xₙ₊₁ − xₙ₋₁)/(2Δt)",
+    "units": "x, h, d cm · t s · v cm/s · a cm/s²",
+    "method": "Başlangıçtaki belirsiz izi atla. Net bir izi 0 seç, sonraki altı uzaklığı oradan ölç. Sıfır seçtiğin anda disk hareket ediyor olabilir. İç noktalarda iki komşunun farkını al. Uçlarda iki komşu yoktur.",
+    "table": [
+      [
+        "t (s)",
+        "0",
+        "0,1",
+        "0,2",
+        "0,3",
+        "0,4"
+      ],
+      [
+        "x (cm)",
+        "0",
+        "1,48",
+        "3,92",
+        "7,32",
+        "11,68"
+      ],
+      [
+        "v (cm/s)",
+        "—",
+        "19,6",
+        "29,2",
+        "38,8",
+        "—"
+      ]
+    ],
+    "steps": [
+      "h = 10 cm ve d = 100 cm al. a(teorik) = 980 × 0,10 = 98 cm/s².",
+      "0,2 s anında v = (7,32 − 1,48)/0,2 = 29,2 cm/s. Komşu izlerin arasında iki zaman aralığı var.",
+      "v–t doğrusunun eğimi (38,8 − 19,6)/(0,3 − 0,1) = 96 cm/s². İşaretin pozitif oluşu +x yönünde hızlanmayı gösterir.",
+      "Hata = 100 × |96 − 98|/98 ≈ %2,04. Küçük deneysel değer, artık sürtünme veya h ölçümündeki sapmayla açıklanabilir."
+    ],
+    "graphs": [
+      [
+        "t (s)",
+        "x (cm)",
+        [
+          0,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        [
+          0,
+          1.48,
+          3.92,
+          7.32,
+          11.68
+        ],
+        "Teğetin eğimi anlık hızdır. Giderek dikleşir."
+      ],
+      [
+        "t (s)",
+        "v (cm/s)",
+        [
+          0.1,
+          0.2,
+          0.3
+        ],
+        [
+          19.6,
+          29.2,
+          38.8
+        ],
+        "Doğrunun eğimi ivmedir. Uzatılırsa başlangıç hızı 10 cm/s okunur."
+      ]
+    ],
+    "ask": [
+      "Frekans 20 Hz ise 2. iz ile 6. iz arası kaç saniye?",
+      "0,20 s",
+      "0,25 s",
+      "0,05 s",
+      "Dört aralık var. 4/20 = 0,20 s."
+    ],
+    "classic": [
+      "x–t eğrisi gittikçe dikleşiyor. v–t doğrusunun denklemi v = 5 + 90t (cm/s). h/d = 0,1 için ilk hızı, ivmeyi ve hata yüzdesini bul. x–t neden doğru çıkmadı?",
+      "Sabit terim 5 cm/s, eğim 90 cm/s². Beklenen ivme 98 cm/s² olduğundan hata 8/98 × 100 ≈ %8,16. Hız her saniye arttığı için eşit sürelerde alınan yollar büyür. Konumda ½at² terimi vardır."
+    ]
+  },
+  {
+    "title": "İki boyutta hareket",
+    "hint": "Atış, bileşenler ve tepe noktası",
+    "page": 16,
+    "setup": "Disk atıcı eğimli hava masasında diski çapraz yollar. x ekseni masada yatay, +y eğim boyunca yukarı olsun. Atış açısı α, masanın eğimi φ. Föyde atıcı 60° ile kurulur. Düzlem boyunca aşağı çeken bileşen g sin φ’dir.",
+    "law": "x = vₓt   ·   y = vᵧ₀t − ½g sin φ · t²",
+    "units": "x, y cm · vₓ, vᵧ cm/s · aᵧ cm/s² · açılar derece",
+    "method": "Başlangıca yakın net izi orijin al. Gönye ile her izin x ve y uzaklıklarını kaydet. x–t eğimini ve iç noktalar için vᵧ = (yₙ₊₁ − yₙ₋₁)/(2Δt) değerlerini bul. Sürat √(vₓ² + vᵧ²).",
+    "table": [
+      [
+        "t (s)",
+        "0",
+        "0,1",
+        "0,2",
+        "0,3",
+        "0,4"
+      ],
+      [
+        "x (cm)",
+        "0",
+        "1,2",
+        "2,4",
+        "3,6",
+        "4,8"
+      ],
+      [
+        "y (cm)",
+        "0",
+        "1,5",
+        "2",
+        "1,5",
+        "0"
+      ]
+    ],
+    "steps": [
+      "Hesabı kolaylaştıran örnek atışta tan α = 5/3, h/d = 0,1. vₓ = 4,8/0,4 = 12 cm/s. vᵧ₀ = 12 tan α = 20 cm/s.",
+      "0,1 s’de vᵧ = (2 − 0)/0,2 = 10 cm/s. Sürat √244 ≈ 15,62 cm/s. 0,2 s’de vᵧ = 0, 0,3 s’de −10 cm/s.",
+      "aᵧ = (−10 − 10)/0,2 = −100 cm/s². Teori −98 cm/s². Hata 2/98 × 100 ≈ %2,04.",
+      "y–t tepesinde 2 cm okunur. Deneysel ivme ile vᵧ₀²/(2|aᵧ|) = 2 cm, teorik ivme ile 2,04 cm. Atıcı açısı ve eksenleri çizerken yapılan sapma sonucu etkiler."
+    ],
+    "graphs": [
+      [
+        "t (s)",
+        "x (cm)",
+        [
+          0,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        [
+          0,
+          1.2,
+          2.4,
+          3.6,
+          4.8
+        ],
+        "Sabit eğim, sabit yatay hız."
+      ],
+      [
+        "t (s)",
+        "y (cm)",
+        [
+          0,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        [
+          0,
+          1.5,
+          2,
+          1.5,
+          0
+        ],
+        "Tepe noktasının teğeti yataydır."
+      ],
+      [
+        "t (s)",
+        "vᵧ (cm/s)",
+        [
+          0,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        [
+          20,
+          10,
+          0,
+          -10,
+          -20
+        ],
+        "Negatif eğim, aşağı yönlü ivme."
+      ]
+    ],
+    "ask": [
+      "Tepe noktasında hangi nicelik sıfır?",
+      "vᵧ",
+      "Sürat",
+      "aᵧ",
+      "Disk yatayda ilerler. Eğim boyunca yerçekimi etkisi sürer."
+    ],
+    "classic": [
+      "x–t eğimi 10 cm/s, atış açısı 60°, aᵧ = −100 cm/s². Disk tepeye ne zaman ulaşır? Yükselmesi ve tepedeki sürati kaçtır?",
+      "vᵧ₀ = 10 tan60° = 10√3 cm/s. vᵧ = 0 koşulundan t = 10√3/100 ≈ 0,173 s. Yükselme 300/200 = 1,5 cm. Yalnız yatay bileşen kalır, sürat 10 cm/s."
+    ]
+  },
+  {
+    "title": "Newton yasaları",
+    "hint": "Eğimli Atwood düzeneği ve gerilme",
+    "page": 19,
+    "setup": "Eğimli masadaki iki disk ideal bir iple makaralar üzerinden bağlıdır. Ek kütleli m₂ aşağı iner, m₁ yukarı çıkar. Her diskin kendi hareketini pozitif al. İp uzamadığı için ivme büyüklükleri aynıdır.",
+    "law": "m₂g sin φ − T = m₂a  ·  T − m₁g sin φ = m₁a",
+    "units": "m₁, m₂ kg · a ve g m/s² · T gerilme (N) · sin φ = h/d",
+    "method": "İki denklemi topla. İp gerilmesi elenir. a = (m₂ − m₁)g sin φ/(m₁ + m₂). Durgun başlangıçta her iz dizisi için y = ½at². Yatay eksene t² yaz. y–t grafiğinin teğeti hızı verir.",
+    "table": [
+      [
+        "t² (s²)",
+        "0",
+        "0,25",
+        "1"
+      ],
+      [
+        "y₁ (cm)",
+        "0",
+        "2,25",
+        "9"
+      ],
+      [
+        "y₂ (cm)",
+        "0",
+        "2,5",
+        "10"
+      ]
+    ],
+    "steps": [
+      "m₁ = 0,20 kg, m₂ = 0,30 kg, sin φ = 0,10. Teorik a = (0,10/0,50) × 9,8 × 0,10 = 0,196 m/s².",
+      "İki y–t² eğimi 9 ve 10 cm/s². İkiyle çarpınca a₁ = 18 ve a₂ = 20 cm/s². Ortalama 19 cm/s² = 0,19 m/s².",
+      "g(deney) = 0,19 × 0,50/(0,10 × 0,10) = 9,5 m/s². Hem a hem g için bağıl hata yaklaşık %3,06.",
+      "T = m₁(g(deney) sin φ + a) = 0,20(0,95 + 0,19) = 0,228 N. Diğer diskle kontrol 0,30(0,95 − 0,19) = 0,228 N.",
+      "İvme farkı iz başlangıçlarının farklı seçilmesinden kaynaklanabilir. Makaradaki sürtünme deneysel ivmeyi azaltabilir."
+    ],
+    "graphs": [
+      [
+        "t² (s²)",
+        "y₁ (cm)",
+        [
+          0,
+          0.25,
+          1
+        ],
+        [
+          0,
+          2.25,
+          9
+        ],
+        "Hafif diskte eğim a₁/2."
+      ],
+      [
+        "t² (s²)",
+        "y₂ (cm)",
+        [
+          0,
+          0.25,
+          1
+        ],
+        [
+          0,
+          2.5,
+          10
+        ],
+        "Ağır diskte eğim a₂/2."
+      ]
+    ],
+    "ask": [
+      "İki kütle eşitse, başlangıçta duran sistemde ne olur?",
+      "a = 0 ve T = mg sin φ",
+      "a = g",
+      "T = 0 ve a = g sin φ",
+      "İki ağırlığın eğim boyunca etkileri birbirini dengeler. Bu düzende ivmeden g hesaplanamaz."
+    ],
+    "classic": [
+      "Diskler zıt yönde giderken iki eğim de pozitif olabilir mi? Durgun başlangıçta eğimler 11 ve 13 cm/s² ise raporlanan ivmeyi hesapla.",
+      "Her diske kendi hareket yönünde pozitif eksen seçildiğinde iki yer değiştirme de pozitiftir. İvmeler 22 ve 26 cm/s² olur. Ortalamaları 24 cm/s². Tek bir ortak eksen kullansaydık işaretler ters olurdu."
+    ]
+  },
+  {
+    "title": "Çarpışmalar ve momentum",
+    "hint": "İki diskin izleri, vektörler ve enerji",
+    "page": 23,
+    "setup": "Yatay hava masasında iki diski önce çarpıştırıp ayır, sonra cırt bantla yapışmalarını sağla. Çarpışma kısa olduğu için dış itme ihmal edilir. Eşzamanlı iki izin arasındaki orta nokta, eşit kütlelerde kütle merkezidir.",
+    "law": "P = m₁v₁ + m₂v₂   ·   Vₖₘ = P/(m₁ + m₂)",
+    "units": "Hızlar vektör (m/s) · P toplam momentum (kg·m/s) · K enerji (J)",
+    "method": "Temas anını aşmadan her düz kol üzerinde iki zaman aralığı seç. Δx ve Δy’yi süreye böl. Hız oklarını ölçekli çiz, kütleyle çarpıp uç uca ekle. Eşit olmayan kütlelerde kütle merkezi konumu (m₁r₁ + m₂r₂)/(m₁ + m₂).",
+    "table": [
+      [
+        "v (m/s)",
+        "Önce",
+        "Ayrılınca",
+        "Yapışınca"
+      ],
+      [
+        "A",
+        "(2, 0)",
+        "(1, 1)",
+        "(1, 0)"
+      ],
+      [
+        "B",
+        "(0, 0)",
+        "(1, −1)",
+        "(1, 0)"
+      ]
+    ],
+    "steps": [
+      "Her disk 0,20 kg. 10 Hz’de iki aralıkta A, x yönünde 40 cm ilerlerse vₓ = 0,40/0,20 = 2 m/s. B başlangıçta duruyor.",
+      "Önce P = (0,40, 0). Ayrılınca P = 0,20(1, 1) + 0,20(1, −1) = (0,40, 0) kg·m/s. Her iki anda Vₖₘ = (1, 0) m/s.",
+      "K = ½m(vₓ² + vᵧ²). Önce 0,40 J, ayrılınca 0,20 + 0,20 = 0,40 J. Bu veriler esnek çarpışmaya uyar.",
+      "Bantlı tekrarda ortak hız P/0,40 = (1, 0) m/s. K = ½ × 0,40 × 1² = 0,20 J. Kinetik enerjinin %50’si ses, ısınma ve şekil değişimi gibi süreçlere gider.",
+      "Bantlı diskler dönüyorsa öteleme hesabı dönme enerjisini kapsamaz. Eğik masa dış itme oluşturur. Pᵧ başlangıçta sıfırsa yüzde yerine mutlak fark yaz."
+    ],
+    "graphs": [
+      [
+        "t (s)",
+        "xₖₘ (m)",
+        [
+          0,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        [
+          0,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "Çarpışma 0,2 s’de. Kütle merkezi doğrusunun eğimi iki tarafta da 1 m/s."
+      ],
+      [
+        "t (s)",
+        "yₐ (m)",
+        [
+          0,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        [
+          0,
+          0,
+          0,
+          0.1,
+          0.2
+        ],
+        "A diskinin y hızı esnek çarpışmada 0’dan 1 m/s’ye çıkar."
+      ]
+    ],
+    "ask": [
+      "İki disk yapışınca hangi büyüklük korunur? Dış itme yok.",
+      "Toplam momentum",
+      "Her diskin kendi momentumu",
+      "Öteleme kinetik enerjisi",
+      "İç itmeler eşit ve zıttır. Kütle merkezinin hızı değişmez."
+    ],
+    "classic": [
+      "Eşit kütleli disklerin ilk hızları (3, 0) ve (0, 4) m/s. Yapıştıklarında ortak hız vektörü ve sürat nedir?",
+      "Toplam momentumu toplam kütleye böl. V = m(3, 4)/(2m) = (1,5, 2) m/s. Büyüklük √(1,5² + 2²) = 2,5 m/s. Birbirine dik hızların büyüklüklerini doğrudan toplamak yön bilgisini kaybettirir."
+    ]
+  },
+  {
+    "title": "Dönme hareketi",
+    "hint": "Disk, ip gerilmesi ve eylemsizlik momenti",
+    "page": 31,
+    "setup": "Eğik hava masasındaki m kütlesi aşağı kayarken ip, merkezi sabit M kütleli düzgün diski döndürür. İp kaymadan R yarıçapından çözülür. Ağırlığın eğim boyunca bileşeninin bir kısmı gerilmeyi karşılar. Gerilmenin torku diski hızlandırır.",
+    "law": "mg sin φ − T = ma  ·  TR = Iα  ·  a = Rα",
+    "units": "m, M kg · R, y m · α rad/s² · ω rad/s · I kg·m² · T N",
+    "method": "Föyün PDF 36. sayfasında 10 Hz ayarı var. İlk izi durgun bırakma anında al. +y aşağı olsun. t = n/f ve t² sütunlarını doldur. Grafikte y = ½at². Eğim a/2, açısal ivme a/R. Hesapta cm’yi metreye çevir.",
+    "table": [
+      [
+        "İz",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      [
+        "t (s)",
+        "0",
+        "0,1",
+        "0,2",
+        "0,3",
+        "0,4"
+      ],
+      [
+        "t² (s²)",
+        "0",
+        "0,01",
+        "0,04",
+        "0,09",
+        "0,16"
+      ],
+      [
+        "y (cm)",
+        "0",
+        "0,24",
+        "0,96",
+        "2,16",
+        "3,84"
+      ]
+    ],
+    "steps": [
+      "Örnek m = 0,20 kg, M = 0,40 kg, R = 0,05 m, h/d = 0,10. φ = arcsin(0,10) ≈ 5,74°. g = 9,8 m/s².",
+      "Eğim = 3,84/0,16 = 24 cm/s². a = 48 cm/s² = 0,48 m/s². Düzgün disk için Iₜ = MR²/2. T = Iₜa/R² = Ma/2 olduğundan aₜ = mg sin φ/(m + M/2) = 0,49 m/s². Hata %2,04.",
+      "α = 0,48/0,05 = 9,6 rad/s². Teorik αₜ = 0,49/0,05 = 9,8 rad/s². T = 0,20(0,98 − 0,48) = 0,100 N. İdeal disk bağıntısıyla aynı ölçülen ivmede T = Ma/2 = 0,096 N.",
+      "Iₑ = RT/α = 0,005/9,6 ≈ 0,000521 kg·m². Iₜ = 0,000500 kg·m². Yuvarlamadan hesapla, hata ≈ %4,17.",
+      "v = at = 0,192 m/s. ω = v/R = 3,84 rad/s. Kaybedilen potansiyel enerji mgy sin φ = 0,0075264 J. Burada y = 0,0384 m, dikey düşüş y sin φ.",
+      "K = ½mv² + ½Iₜω² = 0,0036864 + 0,0036864 = 0,0073728 J. Fark 0,0001536 J. Mil sürtünmesi, ipin kayması veya iz okuma hatası katkı yapabilir."
+    ],
+    "graphs": [
+      [
+        "t² (s²)",
+        "y (cm)",
+        [
+          0,
+          0.01,
+          0.04,
+          0.09,
+          0.16
+        ],
+        [
+          0,
+          0.24,
+          0.96,
+          2.16,
+          3.84
+        ],
+        "Doğrunun eğimini ikiyle çarparak a’yı bul."
+      ],
+      [
+        "t (s)",
+        "y (cm)",
+        [
+          0,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        [
+          0,
+          0.24,
+          0.96,
+          2.16,
+          3.84
+        ],
+        "Aynı konumların zamana göre değişimi paraboliktir."
+      ]
+    ],
+    "ask": [
+      "R sabitken M artarsa ne olur?",
+      "Çizgisel ivme azalır",
+      "Çizgisel ivme artar",
+      "İvme aynı kalır",
+      "Düzgün disk için a = mg sin φ/(m + M/2). Payda büyür."
+    ],
+    "classic": [
+      "Durgun başlayan sistemde y–t² eğimi 15 cm/s². R = 6 cm, T = 0,08 N. α ve I nedir? İp kayarsa hangi adım bozulur?",
+      "a = 2 × 15 = 30 cm/s² = 0,30 m/s². α = a/R = 5 rad/s². I = TR/α = 0,08 × 0,06/5 = 0,00096 kg·m². Kayma halinde ipin ivmesi ile çemberin teğetsel ivmesi farklı olabilir, α’yı ayrıca ölçmek gerekir."
+    ]
+  }
+]
+const extra = [
+  [
+    [
+      "Düzenek",
+      "Hava pompası kapatılırsa v–t grafiğinin eğimi nasıl değişir? Masayı yükseltmek neyi değiştirir?",
+      "Hava yastığı azaldığında yüzeyle sürtünme artar. Disk aşağı kayarken net kuvvet mg sin φ − f olur. İvme ve grafiğin eğimi küçülür, hatta disk durabilir. d sabitken h artarsa sin φ = h/d büyür. İdeal ivme artar."
+    ],
+    [
+      "İz okuma",
+      "20 Hz’de ardışık üç konum 2,0 cm, 3,1 cm ve 4,6 cm. Orta noktadaki hızı ve sabit ivmeyi hesapla.",
+      "Bir aralık 0,05 s. İki uç arasındaki süre 0,10 s. Orta hız (4,6 − 2,0)/0,10 = 26 cm/s. İlk aralıkta ortalama hız 22 cm/s, ikincide 30 cm/s. Bu hızlar aralık ortalarına aittir. a = (30 − 22)/0,05 = 160 cm/s²."
+    ],
+    [
+      "Grafik",
+      "Bir arkadaşın x–t grafiğinin iki ucunu birleştirerek ivme buluyor. Yaptığı işlem ne verir? İvme nasıl bulunur?",
+      "Δx/Δt birimi cm/s olan ortalama hızdır. İki farklı zamanda x–t eğrisine teğet çiz. Teğetlerin eğimleri anlık hızları verir. Bu hızların farkını zaman farkına böl. Alternatif olarak v–t doğrusunun eğimini kullan."
+    ],
+    [
+      "Hata yorumu",
+      "Gerçekte 20 Hz ile alınan kaydı 10 Hz sanırsan hız ve ivmeyi nasıl hesaplarsın?",
+      "Her süreyi iki kat kullanırsın. Aynı yer değiştirmeden hesaplanan hız gerçek değerin yarısı olur. İvmede hız farkı da yarıya düştüğü için sonuç gerçeğin dörtte biri olur. Bu sistematik bir hatadır."
+    ]
+  ],
+  [
+    [
+      "Düzenek",
+      "Diski fırlatma açısı 60° iken masanın h/d oranı 0,10. Neden y yönündeki ivme −980 sin 60° alınamaz?",
+      "60° başlangıç hızının bileşenlerini belirler. Ağırlığı düzleme izdüşürmek için masanın eğimi φ gerekir. Yukarı pozitifken aᵧ = −980 × 0,10 = −98 cm/s². İdeal durumda aₓ = 0."
+    ],
+    [
+      "İz okuma",
+      "10 Hz’de ardışık üç nokta cm cinsinden (2, 3), (5, 4), (8, 4). Ortadaki hız vektörünü ve sürati hesapla.",
+      "İki aralık 0,20 s sürer. vₓ = (8 − 2)/0,20 = 30 cm/s. vᵧ = (4 − 3)/0,20 = 5 cm/s. Hız (30, 5) cm/s, sürat √925 ≈ 30,41 cm/s. Düşey bileşen pozitif, disk hâlâ yükseliyor."
+    ],
+    [
+      "Grafik",
+      "vᵧ–t doğrusu başlangıçta 30 cm/s, 0,6 s’de −30 cm/s gösteriyor. Tepe zamanını, yükselmeyi ve başlangıç düzeyine dönüş zamanını grafikten bul.",
+      "Eğim (−30 − 30)/0,6 = −100 cm/s². Doğru 0,3 s’de sıfırı keser. O ana kadarki üçgen alanı ½ × 0,3 × 30 = 4,5 cm yükselmedir. Sonraki eşit büyüklükte negatif alan nedeniyle 0,6 s’de disk başlangıç yüksekliğine döner."
+    ],
+    [
+      "Hata yorumu",
+      "x–t doğrusal, fakat y–t grafiğinin tepesinde iki ardışık nokta aynı yükseklikte. Disk bu aralıkta asılı mı kaldı?",
+      "İki uçta y değerleri eşit olduğundan aralığın ortalama düşey hızı sıfırdır. Sabit düşey ivmede tepe bu iki anın ortasındadır. Disk yatayda ilerlemeyi sürdürür. Yalnız ölçülmüş en yüksek noktayı seçmek gerçek tepeyi düşük gösterebilir."
+    ]
+  ],
+  [
+    [
+      "Serbest cisim diyagramı",
+      "Eğimli Atwood’da iki disk için kuvvetleri gösterip neden m₂g sin φ > T > m₁g sin φ olduğunu açıkla.",
+      "Her diske ağırlık, yüzeye dik normal ve ip boyunca yukarı gerilme etki eder. Sürtünmeyi ihmal et. m₂ aşağı hızlandığından m₂g sin φ − T = m₂a > 0. m₁ yukarı hızlandığından T − m₁g sin φ = m₁a > 0. İdeal ip ve makara için T ortaktır."
+    ],
+    [
+      "Hesap",
+      "m₁ = 150 g, m₂ = 250 g, h = 12 cm, d = 120 cm. g = 9,8 m/s² için a ve T nedir?",
+      "sin φ = 0,10. İki hareket denklemi toplanınca a = (0,250 − 0,150) × 0,98 / 0,400 = 0,245 m/s². T = 0,150 × (0,98 + 0,245) = 0,18375 N. Ağır taraftan 0,250 × (0,98 − 0,245) aynı değeri verir."
+    ],
+    [
+      "Grafik",
+      "Disklere başlangıçta küçük bir itme verilirse y–t² grafiğinden a = 2 × eğim yöntemi kullanılabilir mi?",
+      "y = y₀ + v₀t + ½at². Yatay eksen t² olduğunda v₀t terimi eğriliğe yol açar. En iyi seçenek durgun bırakıp yeniden ölçmektir. Var olan veride y–t için ikinci derece uyumun t² katsayısını ikiyle çarpabilirsin."
+    ],
+    [
+      "Yorum",
+      "İki diske eşit miktarda ek kütle konursa ivme nasıl değişir? Kütle farkı çok küçükken g neden hassas ölçülemez?",
+      "Çekişi belirleyen fark sabit, toplam kütle büyür. Bu yüzden ivme küçülür. g hesabında küçük kütle farkına bölünür. Ölçüm belirsizliği ve makara sürtünmesi net kuvvete göre önemli hale gelir."
+    ]
+  ],
+  [
+    [
+      "Korunum",
+      "Diskler ayrıldığında momentumun ve kinetik enerjinin korunduğunu nasıl sınarsın? Ayrılmaları esnekliği kanıtlar mı?",
+      "Önce ve sonra Σmvₓ ve Σmvᵧ değerlerini ayrı karşılaştır. Dış itme ihmal edilirse ikisi de korunur. Ardından Σ½m(vₓ² + vᵧ²) değerlerine bak. Ayrılan diskler de enerji yitirebilir. İdeal parçacık modelinde esneklik için toplam kinetik enerjinin de korunması gerekir."
+    ],
+    [
+      "İz okuma",
+      "10 Hz’de çarpışma öncesinde bir diskin iki aralıkta konum değişimi (6, −8) cm. Kütlesi 200 g ise momentum vektörü ve kinetik enerjisi nedir?",
+      "Δt = 0,2 s. Hız (0,06, −0,08)/0,2 = (0,3, −0,4) m/s. p = 0,2v = (0,06, −0,08) kg·m/s. Sürat 0,5 m/s. K = ½ × 0,2 × 0,5² = 0,025 J."
+    ],
+    [
+      "Kütle merkezi",
+      "A diski 100 g, B diski 300 g. Aynı anda x değerleri 0 ve 12 cm. 0,2 s sonra 4 ve 16 cm. Kütle merkezini iki anda ve hızını bul.",
+      "xₖₘ = (mₐxₐ + mᵦxᵦ)/(mₐ + mᵦ). Önce 9 cm, sonra 13 cm. Vₖₘ,ₓ = (13 − 9)/0,2 = 20 cm/s. İşaretleri birleştiren doğruyu ağır diske daha yakın bir noktada bölersin."
+    ],
+    [
+      "Hata yorumu",
+      "Çarpışma öncesi toplam pᵧ sıfır, sonrasında 0,003 kg·m/s ölçüldü. Yüzde hata kaçtır? İz seçimi neden önemli?",
+      "Sıfıra bölünemediği için bu bileşenin göreli hatası tanımsızdır. Mutlak fark 0,003 kg·m/s olarak raporlanır ve ölçüm belirsizliğiyle karşılaştırılır. Çarpışma anını geçen bir aralık kullanırsan iki farklı hareketin ortalamasını alırsın."
+    ]
+  ],
+  [
+    [
+      "Türetme",
+      "Eğimdeki kütle ve sabit eksenli düzgün disk için teorik ivmeyi Newton ve tork denklemlerinden çıkar. Diskin yarıçapı neden sadeleşir?",
+      "Hareket yönünde mg sin φ − T = ma. Dönme için TR = Iα ve kayma yoksa α = a/R. Böylece T = Ia/R². İp diskin dış kenarına sarılı ve I = MR²/2 olduğundan T = Ma/2. Sonuç a = mg sin φ/(m + M/2). İpin sarıldığı yarıçap farklıysa bu sadeleşme geçerli olmayabilir."
+    ],
+    [
+      "Grafik",
+      "Durgun başlayan diske bağlı kütle için y–t² doğrusunda (0,04 s², 1 cm) ve (0,36 s², 9 cm) okunuyor. R = 5 cm. a, α ve 0,6 s’de ω nedir?",
+      "Eğim (9 − 1)/(0,36 − 0,04) = 25 cm/s². a = 50 cm/s². α = 50/5 = 10 rad/s². İlk açısal hız sıfır olduğundan ω = 10 × 0,6 = 6 rad/s. Kontrol v = 30 cm/s, v/R = 6 rad/s."
+    ],
+    [
+      "Enerji",
+      "m = 0,20 kg, M = 0,40 kg, R = 0,05 m. Kütle eğim boyunca 0,50 m yol alıyor. sin φ = 0,10, son sürat 0,70 m/s, g = 9,8 m/s². Enerji hesabını yap.",
+      "Düşey düşüş 0,05 m. Potansiyel enerji kaybı 0,20 × 9,8 × 0,05 = 0,098 J. Öteleme enerjisi 0,049 J. I = 0,0005 kg·m² ve ω = 14 rad/s. Dönme enerjisi ½Iω² = 0,049 J. Durgun başlangıçta toplam kazanç 0,098 J, ideal modelle uyumlu."
+    ],
+    [
+      "Hata yorumu",
+      "Milde sürtünme varken yalnız TR = Iα kullanırsan deneysel I nasıl sapar?",
+      "Dönüşe karşı sürtünme torkunun büyüklüğü τₛ olsun. TR − τₛ = Iα. Sadece TR/α hesaplarsan I + τₛ/α bulursun. Pozitif ivmeyle hızlanan diskte eylemsizlik momentini büyük tahmin edersin."
+    ]
+  ]
+]
+const review = [
+  [
+    "Vektörler ve kinematik",
+    "Bölüm 1–4",
+    "Önce eksenleri işaretle. Açı +x’ten ölçülüyorsa x bileşeni A cos θ, y bileşeni A sin θ. Her eksene ayrı hareket denklemi yaz.",
+    "A·B = AB cos θ  •  |A×B| = AB sin θ",
+    "Sabit ivmede v = v₀ + at ve Δx = v₀t + ½at². Atışta yatay hız sabit, düşey hız v₀ sin θ − gt. Hız–zaman grafiğinin işaretli alanı yer değiştirmedir.",
+    "A = (3, 4), B = (−4, 3). Aralarındaki açı?",
+    "A·B = −12 + 12 = 0. İki vektör de sıfırdan farklı, açı 90°."
+  ],
+  [
+    "Kuvvet ve sürtünme",
+    "Bölüm 5",
+    "Her cismi tek başına çiz. Ağırlık aşağı, normal yüzeye dik, sürtünme yüzeydeki göreli kaymaya veya kayma eğilimine ters yönde etkir.",
+    "ΣF = ma  •  fₖ = μₖN  •  fₛ ≤ μₛN",
+    "Düzleme dik başka kuvvet ve ivme yoksa N = mg cos θ. Eğim boyunca ağırlık mg sin θ. Statik sürtünme gerektiği kadar kuvvet verir.",
+    "10 kg sandığı yatayda 15 N ile itiyorsun. μₛ = 0,4 ve g = 10 m/s². Sandık başlangıçta duruyor. Sürtünme?",
+    "Üst sınır 40 N. Denge için 15 N yeter, sürtünme itişe zıt yönde 15 N."
+  ],
+  [
+    "Çembersel hareket",
+    "Bölüm 6",
+    "Merkeze bakan yönü pozitif al. İp, ağırlık, normal veya sürtünmenin bu yöndeki bileşenlerini topla.",
+    "ΣFᵣ = mv²/r  •  v = 2πr/T",
+    "Düşey çemberin içindeki cismin en üst noktasında mg + N = mv²/r. Temas sınırında N = 0. Burada T periyottur.",
+    "Yarıçapı 2 m olan iç rayın tepesinde en düşük temas sürati? g = 10 m/s².",
+    "v = √(gr) = √20 ≈ 4,47 m/s. Daha küçük hızda rayın cismi çekmesi gerekirdi."
+  ],
+  [
+    "İş ve güç",
+    "Bölüm 7",
+    "İş, kuvvetin yer değiştirmeye paralel bileşeniyle hesaplanır. Değişken kuvvette Fₓ–x grafiğinin işaretli alanını topla.",
+    "W = Fd cos θ  •  Wₙₑₜ = ΔK  •  P = F·v",
+    "K = ½mv². İş joule, güç watt. Ortalama güç W/Δt. Anlık güç için o andaki hızı kullan.",
+    "Kuvvet 0–4 m arasında doğrusal olarak 2 N’dan 8 N’a çıkıyor. İş?",
+    "Yamuğun alanı (2 + 8) × 4/2 = 20 J."
+  ],
+  [
+    "Enerji ve yaylar",
+    "Bölüm 8",
+    "Önce sıfır yüksekliğini ve sistemi seç. Kütleçekimi ve yayı potansiyel enerji ile hesaba kattıysan aynı etkileri tekrar iş olarak ekleme.",
+    "Kᵢ + Uᵢ + Wₑₖ = Kₛ + Uₛ  •  U = mgh + ½kx²",
+    "Bu denklemde Wₑₖ, örneğin uygulanan kuvvet veya sürtünmenin işidir. U(x) grafiğinde Fₓ = −dU/dx. Yerel minimum kararlı dengedir.",
+    "k = 200 N/m yay 10 cm sıkışmış. Depolanan enerji?",
+    "x = 0,10 m. U = ½ × 200 × 0,10² = 1 J."
+  ],
+  [
+    "İtme ve çarpışmalar",
+    "Bölüm 9",
+    "Bir yönü pozitif seç. İtme, kuvvet–zaman grafiğinin işaretli alanıdır. Sistemin dış itmesi sıfırsa toplam momentum sabittir.",
+    "J = Δp  •  p = mv  •  Vₖₘ = Σmv/Σm",
+    "Yapışmada ortak hız kullan. Esnek çarpışmada ayrıca toplam K korunur. Çarpışma sonrası yükselmeyi hesaplarken yeni bir enerji denklemi kur.",
+    "1 kg kütle +4 m/s ile gelip −2 m/s ile dönerse itme?",
+    "J = 1 × (−2 − 4) = −6 N·s. Eksi işareti yönü gösterir."
+  ],
+  [
+    "Kütle merkezi",
+    "Bölüm 9 · s. 21–27",
+    "Her konumu kütlesiyle çarp. Toplamı toplam kütleye böl. İki boyutta aynı işlemi x ve y için ayrı yap.",
+    "rₖₘ = Σmr/Σm  •  ΣF dış = M aₖₘ",
+    "Patlama iç kuvvetlerden kaynaklanır. Kısa patlama süresinde dış itme ihmal ediliyorsa kütle merkezinin hızı sabit kalır.",
+    "x = 0’da 3 kg, x = 8 m’de 1 kg var. Kütle merkezi?",
+    "(3 × 0 + 1 × 8)/4 = 2 m. Ağır kütleye daha yakındır."
+  ],
+  [
+    "Açısal hareket ve tork",
+    "Bölüm 10",
+    "Dönme eksenini seç. Kuvvetin etki çizgisinden eksene dik uzaklık moment koludur. Saat yönünün tersini pozitif alabilirsin.",
+    "τ = ±rF sin θ  •  Στ = Iα  •  Kᵈ = ½Iω²",
+    "Düzgün diskte I = MR²/2, ince halkada MR². İnce çubuğun merkezinden dik eksen için ML²/12. Paralel eksende I = Iₖₘ + Md². Tork N·m, I kg·m².",
+    "Çubuğun ucundan geçen dik eksende I kaçtır?",
+    "d = L/2. ML²/12 + ML²/4 = ML²/3. Menteşeden geçen kuvvetlerin o noktaya göre torku sıfır."
+  ],
+  [
+    "Makara ve ip",
+    "Bölüm 10 · B1–B2",
+    "Önce kütlelere ΣF = ma yaz. Ardından makara için net torku yaz. Kaymayan ip iki denklemi bağlar.",
+    "a = Rα  •  v = Rω  •  (T₂ − T₁)R = Iα",
+    "Sabit açısal ivmede ω = ω₀ + αt ve Δθ = ω₀t + ½αt². Çemberde teğetsel ivme αR, merkeze doğru ivme ω²R.",
+    "Tek asılı kütlede düzgün makara için a neden g’den küçüktür?",
+    "mg − T = ma, TR = MR²α/2. T = Ma/2 ve a = mg/(m + M/2). Potansiyel enerji hem ötelemeye hem dönmeye gider."
+  ]
+]
+const exams = [
+  [
+    [
+      "İki araç",
+      "Çıkmış · SAÜ Makina ara sınavı, S2",
+      "Duran kamyon 3 m/s², arkasındaki duran otomobil 4 m/s² ivmeyle aynı anda aynı yöne çıkıyor. Kamyon 96 m gidince otomobil yetişiyor. Süreyi, ilk aralığı ve o andaki hızları bul. İki grafiği nasıl çizersin?",
+      "Kamyon için 96 = ½ × 3t². Pozitif kök t = 8 s.",
+      "Otomobil 2 × 8² = 128 m gider. İlk aralık 128 − 96 = 32 m.",
+      "Hızlar sırasıyla 24 ve 32 m/s. Otomobilin ilk konumu sıfırsa xₖ = 32 + 1,5t² ve xₒ = 2t² eğrileri (8, 128)’de kesişir. v–t doğruları orijinden 3 ve 4 eğimleriyle çıkar."
+    ],
+    [
+      "Rampadaki fırın",
+      "Çıkmış · SAÜ Fizik I finali, S3",
+      "10 kg fırın 37° eğimli rampada durgunken yukarı doğru rampaya paralel 200 N ile 8 m itiliyor. μₖ = 0,25. Uygulanan kuvvetin ve sürtünmenin işini, ΔU, ΔK, ivme ve son sürati bul. sin37° = 0,6, cos37° = 0,8.",
+      "N = 100 × 0,8 = 80 N. Sürtünme 20 N aşağı. İtme işi 200 × 8 = 1600 J, sürtünme işi −160 J.",
+      "ΔU = 100 × 8 × 0,6 = 480 J. Normal iş yapmaz. ΔK = 1600 − 160 − 480 = 960 J.",
+      "Net kuvvet 200 − 60 − 20 = 120 N. a = 12 m/s². v = √(2 × 12 × 8) ≈ 13,86 m/s. Kontrol ½ × 10 × 192 = 960 J."
+    ],
+    [
+      "Çarpışma ve itme",
+      "Ders seti · LinearMomentum S1",
+      "2 kg blok +6 m/s, 4 kg blok −1,5 m/s ile geliyor. İkinci bloğa +16 N·s itme uygulanıyor. Temas 0,020 s. Son hızları, kütle merkezi hızını, enerji kaybını ve ortalama kuvvet büyüklüğünü bul.",
+      "P = 12 − 6 = 6 kg·m/s. Vₖₘ = 6/6 = +1 m/s. Dış itme olmadığı için sonrasında da aynı.",
+      "İkinci blok p₂′ = −6 + 16 = 10, v₂′ = 2,5 m/s. Birinciye ters itme gelir. p₁′ = 12 − 16 = −4, v₁′ = −2 m/s.",
+      "Kᵢ = 36 + 4,5 = 40,5 J. Kₛ = 4 + 12,5 = 16,5 J. Kayıp 24 J, çarpışma esnek olmayan türdedir. |Fₒᵣₜ| = 16/0,020 = 800 N."
+    ],
+    [
+      "Asılı yük",
+      "Uyarlama · Makara B1",
+      "2 kg yük, M = 4 kg ve R = 0,20 m düzgün makaraya sarılı ipten sarkıyor. Serbest bırakılınca a, α, T ve 1,6 m düştükten sonraki sürati bul.",
+      "Yükte 20 − T = 2a. Makara için I = 0,08 kg·m², TR = Iα. Kayma yok, α = a/R. Dolayısıyla T = 2a.",
+      "20 = 4a, a = 5 m/s², α = 25 rad/s² ve T = 10 N.",
+      "v² = 2 × 5 × 1,6 = 16. v = 4 m/s. Enerji kontrolü 32 J = 16 J öteleme + 16 J dönme."
+    ],
+    [
+      "Deney 1 · İz analizi",
+      "Özgün · Rapor 1",
+      "10 Hz’lik kayıtta ardışık beş x değeri 0, 1,5, 4, 7,5 ve 12 cm. h/d = 0,10. İç noktalardaki hızları, deneysel ivmeyi ve yüzde hatayı bul. İlk hız sıfır mı?",
+      "Merkezî fark paydası 0,2 s. Hızlar 4/0,2 = 20, (7,5 − 1,5)/0,2 = 30 ve (12 − 4)/0,2 = 40 cm/s.",
+      "a = (40 − 20)/(0,3 − 0,1) = 100 cm/s². Beklenen 980 × 0,10 = 98 cm/s², hata %2,04.",
+      "v₀ = 20 − 100 × 0,1 = 10 cm/s. Seçilen başlangıç izi bırakma anından sonra oluşmuş olabilir."
+    ]
+  ],
+  [
+    [
+      "Kale direği",
+      "Çıkmış · SAÜ İnşaat finali, S2 · sadeleştirme",
+      "Yerden 20 m/s ve 53° ile vurulan top, 36 m ilerideki 3,05 m yüksekliğindeki üst direk düzleminden kaç metre yukarıda ya da aşağıda geçer? O anda hangi yönde gidiyor? g = 9,8, sin53° = 0,8 ve cos53° = 0,6.",
+      "vₓ = 12 ve vᵧ₀ = 16 m/s. Direğe varış t = 36/12 = 3 s.",
+      "y = 16 × 3 − 4,9 × 9 = 3,90 m. Fark 3,90 − 3,05 = 0,85 m yukarıda.",
+      "vᵧ = 16 − 9,8 × 3 = −13,4 m/s. Top alçalıyor."
+    ],
+    [
+      "Yay ve düşey çember",
+      "Çıkmış · SAÜ 2017 yaz okulu finali, S1",
+      "0,5 kg blok k = 450 N/m yaydan sürtünmesiz yolda ayrılıp R = 1 m düşey iç rayın dibine 15 m/s ile varıyor. Tepeye kadar ortalama sürtünme 6,75 N. π = 3 al. Yayın sıkışmasını, tepe süratini ve temas koşulunu bul.",
+      "½kx² = ½mv². x = 15√(0,5/450) = 0,50 m.",
+      "İlk K = 56,25 J. Yükseklik artışı 2R, ΔU = 10 J. Sürtünme 6,75 × 3 = 20,25 J götürür. K(tepe) = 26 J, v² = 104 ve v ≈ 10,20 m/s.",
+      "Tepede N + mg = mv²/R. N = 52 − 5 = 47 N pozitif. Standart düzgün sürtünme modelinde temas sürer."
+    ],
+    [
+      "Yaylı tampon",
+      "Ders seti · LinearMomentum S2",
+      "2 kg blok, önünde k = 750 N/m yay bulunan durgun 3 kg bloğa yaklaşıyor. Kütle merkezi sağa 1,6 m/s ile gidiyor. İdeal yay ve sürtünmesiz zemin için ilk hızı, en büyük sıkışmayı, bu andaki kuvveti ve ilk bloğun ayrılma hızını bul.",
+      "P = 5 × 1,6 = 8 kg·m/s. v₁ = 8/2 = 4 m/s. Maksimum sıkışmada bağıl hız sıfır, ikisi de 1,6 m/s ile gider.",
+      "Kᵢ = 16 J. Ortak harekette K = ½ × 5 × 1,6² = 6,4 J. Yayda 9,6 J var. x = √(19,2/750) = 0,16 m. F = 120 N.",
+      "İdeal yay enerjiyi geri verir. v₂′ − v₁′ = 4 ve 2v₁′ + 3v₂′ = 8. Buradan v₁′ = −0,8 m/s ve v₂′ = 3,2 m/s."
+    ],
+    [
+      "Menteşeli çubuk",
+      "Uyarlama · Çubuk A1",
+      "Sol ucundan menteşeli düzgün yatay çubuk serbest bırakılıyor. M = 3 kg, L = 2 m. İlk tork, açısal ivme, uç ve merkez ivmeleri ile menteşe kuvvetini bul. Saat yönünün tersini pozitif al.",
+      "Ağırlık ortada, destek soldadır. Desteğin moment kolu sıfır. τ = −30 × 1 = −30 N·m.",
+      "I = ML²/3 = 4 kg·m². α = −30/4 = −7,5 rad/s². İlk anda ω = 0. Serbest uç 15 m/s², merkez 7,5 m/s² aşağı ivmelenir.",
+      "Yukarıyı pozitif al. Hᵧ − 30 = 3 × (−7,5). Hᵧ = 7,5 N yukarı, Hₓ = 0."
+    ],
+    [
+      "Deney 2 · Parabol",
+      "Özgün · Rapor 2",
+      "Bir disk için 0, 0,1 ve 0,2 s’de x sırasıyla 0, 2 ve 4 cm, y sırasıyla 0, 1,5 ve 2 cm. tan α = 1. vₓ, vᵧ₀, aᵧ ve en büyük yükselmeyi hesapla.",
+      "vₓ = 4/0,2 = 20 cm/s. vᵧ₀ = vₓ tan α = 20 cm/s.",
+      "0,1 s’de vᵧ = (2 − 0)/0,2 = 10 cm/s. Dolayısıyla aᵧ = (10 − 20)/0,1 = −100 cm/s².",
+      "Tepeye 0,2 s’de gelir. Yükselme 20²/(2 × 100) = 2 cm. Tablonun son satırıyla uyumlu."
+    ]
+  ],
+  [
+    [
+      "Düz viraj",
+      "Uyarlama · SAÜ İnşaat finali, S3",
+      "Düz yatay virajda R = 80 m ve μₛ = 0,5. Kaymadan dönülebilen en yüksek sürati bul. Kütle iki katına çıkarsa sınır nasıl değişir?",
+      "Yukarıda N, aşağıda mg var. Düşey ivme sıfır, N = mg. Merkez yönündeki statik sürtünme mv²/R sağlar.",
+      "mv²/R ≤ μₛmg. v ≤ √(0,5 × 10 × 80) = 20 m/s = 72 km/sa. Kütle sadeleşir."
+    ],
+    [
+      "F–x grafiği ve güç",
+      "Özgün · Bölüm 7",
+      "2 kg araç durgun başlıyor. Yatay çekiş 0–4 m arasında 2 N’dan 10 N’a doğrusal artıyor, 4–8 m arasında 10 N sabit. Sürtünme yok. Son hız ve son andaki güç nedir?",
+      "İş yamuk ve dikdörtgen alanları toplamıdır. W = 4 × (2 + 10)/2 + 4 × 10 = 64 J.",
+      "K = 64 J = ½ × 2 × v². v = 8 m/s. Anlık güç P = 10 × 8 = 80 W."
+    ],
+    [
+      "Balistik sarkaç",
+      "Özgün · Bölüm 8–9",
+      "20 g mermi 980 g durağan takoza saplanıyor. Birlikte 0,20 m yükseliyorlar. Merminin ilk süratini ve çarpışmada kaybolan kinetik enerjiyi bul.",
+      "Yükselme sırasında mekanik enerji korunur. Ortak sürat V = √(2gh) = 2 m/s.",
+      "Kısa çarpışmada yatay momentum korunur. 0,020u = 1 × 2, u = 100 m/s.",
+      "Kᵢ = ½ × 0,020 × 100² = 100 J. Çarpışma sonrası 2 J kalır. 98 J iç enerji, ses ve deformasyona gider."
+    ],
+    [
+      "Kütleli Atwood",
+      "Uyarlama · Makara B2",
+      "2 ve 4 kg kütleler, M = 4 kg ve R = 0,10 m düzgün makaradan geçen ipin uçlarında düşeyde asılı. İvmeyi, iki gerilmeyi ve açısal ivmeyi bul.",
+      "Ağır kütle aşağı iner. 40 − T₂ = 4a, T₁ − 20 = 2a. Makara torkundan T₂ − T₁ = (M/2)a = 2a.",
+      "Toplayınca 20 = 8a. a = 2,5 m/s². T₂ = 30 N, T₁ = 25 N.",
+      "α = a/R = 25 rad/s². İki gerilmenin farkı makarayı döndüren torku sağlar."
+    ],
+    [
+      "Deney 3 · g ölçümü",
+      "Özgün · Rapor 3",
+      "Eğimli Atwood’da m₁ = 0,1 kg, m₂ = 0,3 kg ve sin φ = 0,20. Durgun başlangıçta y–t² eğimleri 0,47 ve 0,49 m/s². Deneysel g, hata ve T nedir?",
+      "a₁ = 0,94 ve a₂ = 0,98 m/s². Ortalama a = 0,96 m/s².",
+      "g = a(m₁ + m₂)/[(m₂ − m₁) sin φ] = 9,6 m/s². Hata 100 × 0,2/9,8 ≈ %2,04.",
+      "T = 0,1 × (9,6 × 0,20 + 0,96) = 0,288 N. Kontrol 0,3 × (1,92 − 0,96) = 0,288 N."
+    ]
+  ],
+  [
+    [
+      "Tepedeki enerji",
+      "Çıkmış · SAÜ 2017 yaz okulu finali, S2",
+      "20 kg cisim 29,3 m yüksekten 37° açıyla yukarı atılıyor. En yüksek noktadaki kinetik enerji 250 J. İlk sürat, atış noktasına göre yükselme ve yere çarpma sürati nedir? sin37° = 0,6, cos37° = 0,8.",
+      "Tepede yalnız yatay hız var. ½ × 20 × vₓ² = 250, vₓ = 5 m/s. v₀ = 5/0,8 = 6,25 m/s.",
+      "vᵧ₀ = 3,75 m/s. Yükselme 3,75²/20 ≈ 0,703 m.",
+      "İlk ve son konum arasında v² = v₀² + 2g × 29,3. v ≈ 25,00 m/s."
+    ],
+    [
+      "Enerji eğrisi",
+      "Özgün · Bölüm 8",
+      "Bir boyutta U(x) = 2x² − 8x + 10 J, x metre. 2 kg cisim x = 0’da serbest bırakılıyor. Kuvveti, dengeyi, dönüş noktalarını ve en yüksek sürati bul.",
+      "F = −dU/dx = 8 − 4x N. x = 2 m’de kuvvet sıfır. U = 2(x − 2)² + 2 olduğundan kararlı denge.",
+      "Toplam enerji 10 J. Hızın sıfır olduğu yerlerde U = 10, x = 0 ve x = 4 m.",
+      "En az U = 2 J olduğundan en büyük K = 8 J. v = √8 ≈ 2,83 m/s."
+    ],
+    [
+      "Patlama ve kütle merkezi",
+      "Özgün · Bölüm 9",
+      "Durgun cisim üç parçaya ayrılıyor. 2 kg parça doğuya 3 m/s, 1 kg parça kuzeye 8 m/s gidiyor. Üçüncü parça 2 kg. Dış itme yok. Üçüncü hızı, kütle merkezi hızını ve kazanılan toplam kinetik enerjiyi bul.",
+      "Doğu +x ve kuzey +y. İlk iki momentumun toplamı (6, 8) kg·m/s. Üçüncü momentum (−6, −8) olmalı.",
+      "v₃ = (−3, −4) m/s. Sürati 5 m/s. P = 0 kaldığı için Vₖₘ = 0.",
+      "K = ½ × 2 × 9 + ½ × 1 × 64 + ½ × 2 × 25 = 66 J. Kaynak sistemin iç enerjisidir."
+    ],
+    [
+      "Diskin frenlenmesi",
+      "Özgün · Bölüm 10",
+      "M = 4 kg, R = 0,50 m düzgün disk 20 rad/s ile dönüyor. Kenarına dönüşe ters sabit 5 N teğetsel kuvvet uygulanıyor. Durma süresi, açısı ve fren işini bul.",
+      "I = MR²/2 = 0,5 kg·m². τ = −2,5 N·m. α = −5 rad/s².",
+      "0 = 20 − 5t, t = 4 s. Ortalama açısal hız 10 rad/s olduğundan açı 40 rad.",
+      "W = τΔθ = −100 J. İlk dönme enerjisi ½ × 0,5 × 20² = 100 J. Son enerji sıfır."
+    ],
+    [
+      "Deney 4 · İki boyutta çarpışma",
+      "Özgün · Rapor 4",
+      "İki disk de 0,5 kg. Önce hızlar (4, 0) ve (0, 0), sonra (2, 1) ve (2, −1) m/s. Momentum, kütle merkezi hızı ve kinetik enerji için ne söylersin?",
+      "Önce P = (2, 0). Sonra P = 0,5(2, 1) + 0,5(2, −1) = (2, 0) kg·m/s. İki anda da Vₖₘ = (2, 0) m/s.",
+      "Kᵢ = 4 J. Son durumda her disk ½ × 0,5 × 5 = 1,25 J taşır. Toplam 2,5 J. Öteleme enerjisi %37,5 azalmış.",
+      "Diskler ayrılıyor. Dönmeyi ihmal eden parçacık modelinde bu, kısmen esnek olmayan çarpışmadır."
+    ]
+  ],
+  [
+    [
+      "İki kuvvetin bileşkesi",
+      "Uyarlama · Eski final, iki kuvvet sorusu",
+      "5 kg cisim başlangıçta (4, 2) m/s ile gidiyor. Üzerinde (15, 20) ve (−30, 0) N sabit kuvvetler var. İki saniye sonra hızı, yer değiştirmeyi ve net işi bul.",
+      "Net kuvvet (−15, 20) N. İvme (−3, 4) m/s². v = (4, 2) + 2(−3, 4) = (−2, 10) m/s.",
+      "Δr = (8, 4) + 2(−3, 4) = (2, 12) m. W = −15 × 2 + 20 × 12 = 210 J.",
+      "Kontrol ΔK = ½ × 5 × (104 − 20) = 210 J."
+    ],
+    [
+      "Sürtünme ve yay",
+      "Özgün · Bölüm 7–8",
+      "2 kg blok 6 m/s ile 4 m uzunluğunda pürüzlü yatay bölgeye giriyor. μₖ = 0,20. Ardından sürtünmesiz zeminde k = 250 N/m yayı sıkıştırıyor. En büyük sıkışma ve geri dönerken pürüzlü bölgeden çıkış sürati nedir?",
+      "İlk enerji 36 J. Her geçişte sürtünme 0,2 × 20 × 4 = 16 J götürür.",
+      "Yayda 20 J birikir. 125x² = 20, x = 0,40 m.",
+      "Yay enerjisini geri verir. İkinci geçişten sonra 20 − 16 = 4 J kalır. ½ × 2 × v² = 4, v = 2 m/s."
+    ],
+    [
+      "Karşılıklı iki blok",
+      "Ders seti · LinearMomentum S3, seçili şıklar",
+      "4 kg blok +4 m/s, 2 kg blok −3,5 m/s ile yaklaşıyor. Aralarında k = 1200 N/m ideal yay var. Sürtünme yok. Kütle merkezi hızını ve en büyük sıkışmayı bul. İkisi birden durabilir mi?",
+      "P = 16 − 7 = 9 kg·m/s. Vₖₘ = 9/6 = 1,5 m/s. İki blok aynı anda dursa P sıfır olurdu.",
+      "En büyük sıkışmada hızlar eşittir. İlk enerji 32 + 12,25 = 44,25 J. Ortak hareket enerjisi ½ × 6 × 1,5² = 6,75 J.",
+      "½ × 1200 × x² = 37,5. x = 0,25 m."
+    ],
+    [
+      "Çubuğun alt noktası",
+      "Uyarlama · Çubuk A1",
+      "Bir ucundan sabit, düzgün 1,2 m uzunlukta 2 kg çubuk yataydan serbest bırakılıyor. Menteşe sürtünmesiz. Çubuk düşeyden geçerken ω, uç sürati, açısal ivme ve menteşe kuvvetini bul.",
+      "Merkez 0,60 m düşer. I = ML²/3 = 0,96 kg·m². 12 = ½ × 0,96 × ω², ω = 5 rad/s.",
+      "Uç sürati ωL = 6 m/s. Ağırlık doğrusu eksenden geçtiği için tork ve açısal ivme sıfırdır.",
+      "Merkez yukarı doğru ω²L/2 = 15 m/s² ivmelenir. H − 20 = 2 × 15. Menteşe kuvveti 50 N yukarıdır."
+    ],
+    [
+      "Deney 5 · İzden eylemsizliğe",
+      "Özgün · Rapor 5",
+      "10 Hz’de durgun başlangıç izinden 5 aralık sonra y = 5 cm. m = 0,20 kg, M = 0,40 kg, R = 0,04 m, sin φ = 0,08. a, α, T, deneysel I ve teorik I’ye göre yüzde hata nedir?",
+      "t = 5/10 = 0,5 s. a = 2y/t² = 0,40 m/s². α = a/R = 10 rad/s².",
+      "T = 0,20(9,8 × 0,08 − 0,40) = 0,0768 N. Iₑ = RT/α = 0,0003072 kg·m².",
+      "Iₜ = MR²/2 = 0,00032 kg·m². Hata 100 × 0,0000128/0,00032 = %4. Tek noktaya dayanan eğim okuma hatasına duyarlıdır."
+    ]
+  ]
+]
+const reports = [
+  "https://fizik.sakarya.edu.tr/sites/fizik.sakarya.edu.tr/file/Deney_1_Bir_Boyutta_Hareket.pdf",
+  "https://fizik.sakarya.edu.tr/sites/fizik.sakarya.edu.tr/file/Deney2_Iki_Boyutta_Hareket.pdf",
+  "https://fizik.sakarya.edu.tr/sites/fizik.sakarya.edu.tr/file/Deney3_Newton_Yasalari.pdf",
+  "https://fizik.sakarya.edu.tr/sites/fizik.sakarya.edu.tr/file/Deney4_Carpismalar_Momentum.pdf",
+  "https://fizik.sakarya.edu.tr/sites/fizik.sakarya.edu.tr/file/Deney5_Donme_Hareketi.pdf"
+]
+const art = "<svg class=\"art\" aria-hidden=\"true\" viewBox=\"0 0 720 330\" preserveAspectRatio=\"xMaxYMax slice\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs>\n<radialGradient id=\"dusk\" cx=\".71\" cy=\".63\" r=\".66\"><stop stop-color=\"#ff7928\"/><stop offset=\".21\" stop-color=\"#943814\"/><stop offset=\".47\" stop-color=\"#42211a\"/><stop offset=\"1\" stop-color=\"#101011\"/></radialGradient>\n<radialGradient id=\"light\"><stop stop-color=\"#fff0be\"/><stop offset=\".07\" stop-color=\"#ffaa49\"/><stop offset=\".26\" stop-color=\"#ff7913\" stop-opacity=\".48\"/><stop offset=\"1\" stop-color=\"#ff6900\" stop-opacity=\"0\"/></radialGradient>\n<linearGradient id=\"fade\"><stop stop-color=\"#111112\"/><stop offset=\".24\" stop-color=\"#111112\" stop-opacity=\".97\"/><stop offset=\".6\" stop-color=\"#111112\" stop-opacity=\"0\"/></linearGradient>\n\n<radialGradient id=\"ball\" cx=\".34\" cy=\".25\" r=\".75\"><stop stop-color=\"#fffde0\"/><stop offset=\".44\" stop-color=\"#ffb642\"/><stop offset=\"1\" stop-color=\"#e14908\"/></radialGradient>\n<pattern id=\"grid\" patternUnits=\"userSpaceOnUse\" width=\"40\" height=\"40\" x=\"10\" y=\"12\"><path d=\"M0 40V0H40\" fill=\"none\" stroke=\"#ffae64\" stroke-opacity=\".19\"/></pattern>\n</defs>\n<rect width=\"720\" height=\"330\" fill=\"url(#dusk)\"/>\n<g fill=\"#ffddaa\"><circle cx=\"568\" cy=\"162\" r=\"0.5\" opacity=\"0.69\"/><circle cx=\"575\" cy=\"74\" r=\"0.5\" opacity=\"0.77\"/><circle cx=\"122\" cy=\"167\" r=\"0.5\" opacity=\"0.73\"/><circle cx=\"717\" cy=\"187\" r=\"1\" opacity=\"0.42\"/><circle cx=\"716\" cy=\"117\" r=\"1\" opacity=\"0.43\"/><circle cx=\"539\" cy=\"48\" r=\"0.5\" opacity=\"0.69\"/><circle cx=\"335\" cy=\"109\" r=\"0.5\" opacity=\"0.35\"/><circle cx=\"709\" cy=\"55\" r=\"1\" opacity=\"0.67\"/><circle cx=\"233\" cy=\"78\" r=\"0.5\" opacity=\"0.59\"/><circle cx=\"429\" cy=\"17\" r=\"0.5\" opacity=\"0.64\"/><circle cx=\"237\" cy=\"55\" r=\"0.5\" opacity=\"0.42\"/><circle cx=\"357\" cy=\"143\" r=\"0.5\" opacity=\"0.31\"/><circle cx=\"43\" cy=\"162\" r=\"1\" opacity=\"0.45\"/><circle cx=\"595\" cy=\"154\" r=\"0.5\" opacity=\"0.69\"/><circle cx=\"213\" cy=\"150\" r=\"0.5\" opacity=\"0.40\"/><circle cx=\"608\" cy=\"40\" r=\"1\" opacity=\"0.21\"/><circle cx=\"182\" cy=\"129\" r=\"1\" opacity=\"0.33\"/><circle cx=\"434\" cy=\"103\" r=\"0.5\" opacity=\"0.28\"/><circle cx=\"250\" cy=\"155\" r=\"0.5\" opacity=\"0.73\"/><circle cx=\"270\" cy=\"142\" r=\"0.5\" opacity=\"0.17\"/><circle cx=\"304\" cy=\"175\" r=\"0.5\" opacity=\"0.71\"/><circle cx=\"595\" cy=\"146\" r=\"1\" opacity=\"0.74\"/><circle cx=\"52\" cy=\"83\" r=\"0.5\" opacity=\"0.65\"/><circle cx=\"256\" cy=\"60\" r=\"0.5\" opacity=\"0.42\"/><circle cx=\"77\" cy=\"183\" r=\"1\" opacity=\"0.24\"/><circle cx=\"178\" cy=\"121\" r=\"0.5\" opacity=\"0.51\"/><circle cx=\"472\" cy=\"39\" r=\"0.5\" opacity=\"0.25\"/><circle cx=\"550\" cy=\"169\" r=\"0.5\" opacity=\"0.58\"/><circle cx=\"196\" cy=\"30\" r=\"0.5\" opacity=\"0.71\"/><circle cx=\"136\" cy=\"146\" r=\"1\" opacity=\"0.28\"/><circle cx=\"521\" cy=\"59\" r=\"0.5\" opacity=\"0.71\"/><circle cx=\"88\" cy=\"150\" r=\"1\" opacity=\"0.53\"/><circle cx=\"399\" cy=\"167\" r=\"0.5\" opacity=\"0.69\"/><circle cx=\"591\" cy=\"113\" r=\"0.5\" opacity=\"0.79\"/><circle cx=\"559\" cy=\"43\" r=\"0.5\" opacity=\"0.51\"/><circle cx=\"359\" cy=\"81\" r=\"0.5\" opacity=\"0.67\"/><circle cx=\"404\" cy=\"106\" r=\"0.5\" opacity=\"0.54\"/><circle cx=\"59\" cy=\"106\" r=\"0.5\" opacity=\"0.78\"/><circle cx=\"316\" cy=\"64\" r=\"0.5\" opacity=\"0.41\"/><circle cx=\"157\" cy=\"13\" r=\"0.5\" opacity=\"0.52\"/><circle cx=\"290\" cy=\"53\" r=\"0.5\" opacity=\"0.68\"/><circle cx=\"190\" cy=\"30\" r=\"1\" opacity=\"0.68\"/><circle cx=\"490\" cy=\"93\" r=\"0.5\" opacity=\"0.79\"/><circle cx=\"405\" cy=\"181\" r=\"0.5\" opacity=\"0.22\"/><circle cx=\"713\" cy=\"36\" r=\"0.5\" opacity=\"0.41\"/><circle cx=\"493\" cy=\"74\" r=\"0.5\" opacity=\"0.22\"/><circle cx=\"393\" cy=\"98\" r=\"0.5\" opacity=\"0.41\"/><circle cx=\"57\" cy=\"171\" r=\"0.5\" opacity=\"0.22\"/><circle cx=\"53\" cy=\"97\" r=\"0.5\" opacity=\"0.42\"/><circle cx=\"423\" cy=\"168\" r=\"0.5\" opacity=\"0.75\"/><circle cx=\"553\" cy=\"110\" r=\"0.5\" opacity=\"0.46\"/><circle cx=\"226\" cy=\"160\" r=\"1\" opacity=\"0.22\"/><circle cx=\"590\" cy=\"126\" r=\"0.5\" opacity=\"0.68\"/><circle cx=\"182\" cy=\"24\" r=\"0.5\" opacity=\"0.30\"/><circle cx=\"401\" cy=\"104\" r=\"0.5\" opacity=\"0.21\"/><circle cx=\"195\" cy=\"86\" r=\"1\" opacity=\"0.48\"/><circle cx=\"594\" cy=\"23\" r=\"0.5\" opacity=\"0.49\"/><circle cx=\"440\" cy=\"185\" r=\"0.5\" opacity=\"0.53\"/><circle cx=\"457\" cy=\"95\" r=\"1\" opacity=\"0.37\"/><circle cx=\"702\" cy=\"78\" r=\"0.5\" opacity=\"0.28\"/><circle cx=\"75\" cy=\"184\" r=\"0.5\" opacity=\"0.67\"/><circle cx=\"567\" cy=\"59\" r=\"0.5\" opacity=\"0.28\"/><circle cx=\"405\" cy=\"25\" r=\"1\" opacity=\"0.68\"/><circle cx=\"640\" cy=\"43\" r=\"1\" opacity=\"0.55\"/><circle cx=\"647\" cy=\"57\" r=\"0.5\" opacity=\"0.26\"/><circle cx=\"530\" cy=\"161\" r=\"0.5\" opacity=\"0.42\"/><circle cx=\"120\" cy=\"5\" r=\"1\" opacity=\"0.66\"/><circle cx=\"488\" cy=\"123\" r=\"1\" opacity=\"0.39\"/><circle cx=\"490\" cy=\"28\" r=\"0.5\" opacity=\"0.46\"/><circle cx=\"365\" cy=\"73\" r=\"1\" opacity=\"0.77\"/><circle cx=\"375\" cy=\"68\" r=\"0.5\" opacity=\"0.49\"/><circle cx=\"215\" cy=\"44\" r=\"0.5\" opacity=\"0.40\"/><circle cx=\"200\" cy=\"103\" r=\"0.5\" opacity=\"0.74\"/><circle cx=\"217\" cy=\"16\" r=\"1\" opacity=\"0.78\"/><circle cx=\"478\" cy=\"7\" r=\"0.5\" opacity=\"0.38\"/><circle cx=\"432\" cy=\"123\" r=\"0.5\" opacity=\"0.65\"/><circle cx=\"506\" cy=\"118\" r=\"0.5\" opacity=\"0.18\"/><circle cx=\"596\" cy=\"155\" r=\"0.5\" opacity=\"0.46\"/><circle cx=\"369\" cy=\"174\" r=\"0.5\" opacity=\"0.42\"/><circle cx=\"324\" cy=\"18\" r=\"0.5\" opacity=\"0.42\"/><circle cx=\"687\" cy=\"80\" r=\"1\" opacity=\"0.57\"/><circle cx=\"441\" cy=\"108\" r=\"0.5\" opacity=\"0.74\"/><circle cx=\"387\" cy=\"156\" r=\"0.5\" opacity=\"0.79\"/><circle cx=\"434\" cy=\"184\" r=\"0.5\" opacity=\"0.36\"/><circle cx=\"619\" cy=\"152\" r=\"0.5\" opacity=\"0.45\"/><circle cx=\"538\" cy=\"57\" r=\"0.5\" opacity=\"0.77\"/><circle cx=\"627\" cy=\"186\" r=\"1\" opacity=\"0.63\"/><circle cx=\"620\" cy=\"40\" r=\"0.5\" opacity=\"0.61\"/><circle cx=\"49\" cy=\"187\" r=\"0.5\" opacity=\"0.60\"/><circle cx=\"605\" cy=\"169\" r=\"0.5\" opacity=\"0.68\"/><circle cx=\"274\" cy=\"106\" r=\"0.5\" opacity=\"0.66\"/><circle cx=\"336\" cy=\"103\" r=\"1\" opacity=\"0.40\"/><circle cx=\"189\" cy=\"79\" r=\"1\" opacity=\"0.23\"/><circle cx=\"282\" cy=\"128\" r=\"0.5\" opacity=\"0.45\"/><circle cx=\"692\" cy=\"164\" r=\"0.5\" opacity=\"0.64\"/><circle cx=\"691\" cy=\"25\" r=\"0.5\" opacity=\"0.17\"/><circle cx=\"528\" cy=\"156\" r=\"0.5\" opacity=\"0.54\"/><circle cx=\"94\" cy=\"122\" r=\"0.5\" opacity=\"0.35\"/><circle cx=\"596\" cy=\"67\" r=\"0.5\" opacity=\"0.54\"/><circle cx=\"550\" cy=\"125\" r=\"0.5\" opacity=\"0.72\"/><circle cx=\"244\" cy=\"127\" r=\"0.5\" opacity=\"0.40\"/><circle cx=\"255\" cy=\"81\" r=\"0.5\" opacity=\"0.16\"/><circle cx=\"361\" cy=\"111\" r=\"0.5\" opacity=\"0.43\"/><circle cx=\"387\" cy=\"171\" r=\"1\" opacity=\"0.44\"/><circle cx=\"429\" cy=\"32\" r=\"1\" opacity=\"0.48\"/><circle cx=\"274\" cy=\"29\" r=\"0.5\" opacity=\"0.73\"/><circle cx=\"89\" cy=\"141\" r=\"0.5\" opacity=\"0.18\"/><circle cx=\"611\" cy=\"180\" r=\"0.5\" opacity=\"0.25\"/><circle cx=\"55\" cy=\"15\" r=\"0.5\" opacity=\"0.34\"/><circle cx=\"548\" cy=\"186\" r=\"0.5\" opacity=\"0.77\"/><circle cx=\"1\" cy=\"5\" r=\"0.5\" opacity=\"0.35\"/><circle cx=\"463\" cy=\"114\" r=\"1\" opacity=\"0.78\"/><circle cx=\"658\" cy=\"86\" r=\"0.5\" opacity=\"0.33\"/><circle cx=\"54\" cy=\"15\" r=\"1\" opacity=\"0.59\"/><circle cx=\"431\" cy=\"144\" r=\"0.5\" opacity=\"0.55\"/></g>\n<rect width=\"720\" height=\"330\" fill=\"url(#grid)\"/>\n<path d=\"M100 272H720M450 63V272M530 86V272\" stroke=\"#ffb570\" stroke-opacity=\".55\" stroke-dasharray=\"5 6\"/>\n<path d=\"M210 271.8 Q450 -145.8 690 271.8\" fill=\"none\" stroke=\"#ffbf79\" stroke-width=\"2\"/>\n<path d=\"M530 86.2l108 62.64 -14 -1m14 1 -7 -13M530 86.2h108v62.64\" fill=\"none\" stroke=\"#fff2cb\" stroke-width=\"1.5\"/>\n<circle cx=\"530\" cy=\"86.2\" r=\"94\" fill=\"url(#light)\"/>\n<circle cx=\"210\" cy=\"271.8\" r=\"5\" fill=\"#ffbb76\" opacity=\"1\"/><circle cx=\"250\" cy=\"208.0\" r=\"5\" fill=\"#ffbb76\" opacity=\"1\"/><circle cx=\"290\" cy=\"155.8\" r=\"5\" fill=\"#ffbb76\" opacity=\"1\"/><circle cx=\"330\" cy=\"115.2\" r=\"5\" fill=\"#ffbb76\" opacity=\"1\"/><circle cx=\"370\" cy=\"86.2\" r=\"5\" fill=\"#ffbb76\" opacity=\"1\"/><circle cx=\"410\" cy=\"68.8\" r=\"5\" fill=\"#ffbb76\" opacity=\"1\"/><circle cx=\"450\" cy=\"63.0\" r=\"5\" fill=\"#ffbb76\" opacity=\"1\"/><circle cx=\"490\" cy=\"68.8\" r=\"5\" fill=\"#ffbb76\" opacity=\"1\"/><circle cx=\"530\" cy=\"86.2\" r=\"15\" fill=\"url(#ball)\" opacity=\"1\"/><circle cx=\"570\" cy=\"115.2\" r=\"5\" fill=\"#ffbb76\" opacity=\".55\"/><circle cx=\"610\" cy=\"155.8\" r=\"5\" fill=\"#ffbb76\" opacity=\".55\"/><circle cx=\"650\" cy=\"208.0\" r=\"5\" fill=\"#ffbb76\" opacity=\".55\"/><circle cx=\"690\" cy=\"271.8\" r=\"5\" fill=\"#ffbb76\" opacity=\".55\"/>\n<rect width=\"720\" height=\"330\" fill=\"url(#fade)\"/>\n</svg>"
+const common = "<section class=\"box\"><h2>Ortak hesaplar</h2><p>Hava masasında ark üreteci saniyede f iz bırakır. Ardışık iki iz arası Δt = 1/f. Beş nokta dört aralıktır. 10 Hz’de toplam süre 0,4 saniyedir. Kendi kaydındaki frekansı kullan.</p><p>Grafikte düşey farkı yatay farka böl. Deney noktaları saçılıyorsa onları temsil eden doğrunun birbirinden uzak iki noktasını seç. Birimleri de böl.</p><p>Yüzde hata = 100 × |deneysel − teorik| / |teorik|. Teorik değer sıfırsa mutlak farkı yaz. 980 cm/s² = 9,8 m/s². 1 cm = 0,01 m ve 1 g = 0,001 kg.</p></section>"
+const sources = "<h1>Kaynaklar ve sınav formatı</h1><section class=\"box\"><h2>Finalde nasıl bir dağılım var?</h2><p>30 Aralık 2026, saat 11.00. Ders duyurusuna göre beş klasik sorudan biri vize kapsamından, üçü iş, güç, enerji, çizgisel momentum ve sabit eksen etrafında dönme konularından, biri dönem içindeki deneylerin teorisi veya analizinden gelecek. Üç ana konudan kaçar soru geleceği belirtilmedi.</p><p>Deneme dağılımı pratik yapmak için seçildi. Deney soruları örnektir. Çözümde sistemi ve yönü tanımla, yasayı yaz, hesabını ve birimini göster. Sonucu bir cümleyle yorumla.</p></section>\n<section class=\"box\"><h2>Deneyler</h2><p>SAÜ Fizik Bölümü, 2026–27 güz dönemi servis dersleri. Tablolar alıştırma için hazırlanmış örnek veriler içerir.</p><a class=\"back\" href=\"https://fizik.sakarya.edu.tr/sites/fizik.sakarya.edu.tr/file/Fizik-1_foy_5_DENEY_pdf_11.05__.37__1___.pdf\">Beş deneyin föyü ↗</a><br><a class=\"back\" href=\"https://fizik.sakarya.edu.tr/tr/duyuru/goster/162322/2026-2027-guz-donemi-servis-dersi-laboratuvari\">Resmî duyuru ve rapor kâğıtları ↗</a></section>\n<section class=\"box\"><h2>Sorular nasıl seçildi?</h2><p><b>Çıkmış</b> etiketli sorular, “Fizik 1 vize final çıkmış eski sorular” derlemesindeki okunabilen sınavlardan sadeleştirildi. Bazıları başka SAÜ bölümlerine ait. Yılı doğrulananlarda tarih var.</p><p><b>Ders seti</b> soruları LinearMomentum alıştırmalarından seçildi. <b>Uyarlama</b> etiketinde sayı veya koşul değiştirildi. Menteşeli çubuk için RotationAboutAFixedAxis1, makaralar için RotationalMotionAboutFixedAxis-2 kullanıldı.</p><p><b>Özgün</b> sorular ders konularını ve deney raporlarındaki hesapları çalıştırır. Kısa tekrarlarda özellikle Chapter 7–10, Bölüm 8, Bölüm 9 s. 21–27 ve Bölüm 10 notlarındaki başlıklar esas alındı.</p></section>"
+function steps(lines){
+ return '<ol>'+lines.map(line=>'<li>'+line+'</li>').join('')+'</ol>'
+}
+function fold(title,body){
+ return '<details><summary>'+title+'</summary>'+body+'</details>'
+}
+function table(rows){
+ return '<div class="tableWrap"><table aria-label="Örnek ölçümler">'+rows.map(row=>'<tr><th scope="row">'+row[0]+'</th>'+row.slice(1).map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</table></div>'
+}
+function graph([xLabel,yLabel,x,y,caption]){
+ const maxX=Math.max(...x)
+ const minY=Math.min(0,...y)
+ const maxY=Math.max(...y)
+ const px=v=>48+203*v/maxX
+ const py=v=>143-110*(v-minY)/(maxY-minY)
+ const fmt=v=>String(Number(v.toFixed(3))).replace('.',',')
+ const line=x.map((v,i)=>px(v)+','+py(y[i])).join(' ')
+ const ticks=[minY,(minY+maxY)/2,maxY].map(v=>
+ '<path stroke="var(--line)" d="M48 '+py(v)+'H251"/><text x="42" y="'+(py(v)+4)+'" text-anchor="end">'+fmt(v)+'</text>').join('')
+ const dots=x.map((v,i)=>'<circle cx="'+px(v)+'" cy="'+py(y[i])+'" r="3.7" fill="currentColor"/>').join('')
+ const labels=[0,maxX/2,maxX].map(v=>'<text x="'+px(v)+'" y="162" text-anchor="middle">'+fmt(v)+'</text>').join('')
+ return '<figure><svg role="img" viewBox="0 0 280 192" aria-label="'+yLabel+' ve '+xLabel+' grafiği. '+caption+'"><text x="8" y="17">'+yLabel+'</text>'+ticks+'<path fill="none" stroke="var(--dim)" d="M48 33V143 M48 '+py(0)+'H251"/><polyline points="'+line+'" fill="none" stroke="currentColor" stroke-width="2.5"/>'+dots+labels+'<text x="150" y="185" text-anchor="middle">'+xLabel+'</text></svg><figcaption>'+caption+'</figcaption></figure>'
+}
+
+function physics(){
+const app=document.getElementById('app')
+const storageKey='sau-fizik-2026-v1'
+let marks={}
+const quizOrders=[[1,0,2],[1,2,0],[0,2,1],[2,0,1],[2,1,0]]
+const titles=['Temel hesaplar','Atıştan dönmeye','Enerji ve kuvvet','Sistemleri yorumla','Karma final']
+const number=n=>String(n).padStart(2,'0')
+function temporary(){
+ document.getElementById('storage').textContent='Tarayıcı belleği kapalı. İşaretlerin yalnızca bu oturumda tutulur.'
+}
+try{
+ const stored=JSON.parse(localStorage.getItem(storageKey))
+ if(stored&&typeof stored==='object')marks=stored
+}catch{temporary()}
+function save(){
+ try{localStorage.setItem(storageKey,JSON.stringify(marks))}catch{temporary()}
+}
+function status(keys){
+ const solved=keys.filter(key=>marks[key]==='ok').length
+ const reviewCount=keys.filter(key=>marks[key]==='again').length
+ return {solved,reviewCount,total:keys.length}
+}
+const examKeys=i=>exams[i].map((_,j)=>i+'-'+j)
+const labKeys=i=>[0,1,2,3,4].map(j=>'lab'+i+'-'+j).concat(i+'-4')
+const allExamKeys=exams.flatMap((_,i)=>examKeys(i))
+const allLabKeys=labs.flatMap((_,i)=>labKeys(i))
+function grade(key){
+ return `<div class="targets" data-key="${key}"><button data-grade="ok" aria-pressed="${marks[key]==='ok'}">✓ Çözdüm</button><button data-grade="again" aria-pressed="${marks[key]==='again'}">Tekrar et</button></div>`
+}
+function note(title,body){
+ return `<section class="box"><h2>${title}</h2>${body}</section>`
+}
+function labList(){
+ return labs.map((d,i)=>`<a class="item week" href="#/deney/${i+1}"><span class="num">${number(i+1)}</span><span class="grow"><b>${d.title}</b><small>${d.hint} · ${status(labKeys(i)).solved}/6 soru</small></span><span class="arr">→</span></a>`).join('')
+}
+function examList(){
+ return exams.map((e,i)=>{
+ const s=status(examKeys(i))
+ return `<a class="item paper" href="#/deneme/${i+1}"><span class="num">${number(i+1)}</span><span class="grow"><b>${titles[i]}</b><small>${s.solved}/5 çözüldü · ${s.reviewCount?'Tekrar '+s.reviewCount+' soru':'Deney '+(i+1)}</small><span class="bar" style="display:block"><i style="width:${20*s.solved}%"></i></span></span><span class="arr">${s.solved===5?'İncele':s.solved+s.reviewCount?'Devam':'Başla'} ↗</span></a>`
+ }).join('')
+}
+function home(){
+ const s=status(allExamKeys)
+ const todo=exams.findIndex((_,i)=>status(examKeys(i)).solved<5)
+ const labCount=status(allLabKeys).solved
+ return `<section class="hero"><div><div class="pill">SAÜ / FİZİK I</div><h1>Finale <em>hazırlık.</em></h1>
+ <p>Beş deneyi grafiklerle çalış. Çıkmış sorular ve çözümlü denemelerle finale hazırlan.</p>
+ <div class="actions"><a class="cta" href="#/deneyler">Deneylere çalış ↗</a><a class="secondary" href="#/${todo<0?'performans':'deneme/'+(todo+1)}">${todo<0?'Sonuçlar':s.solved?'Provaya dön':'Provaya başla'} →</a></div></div>${art}</section>
+ <a class="mini" href="#/performans"><span class="miniRate"><i style="--amount:${4*s.solved}%"></i><span><small>Denemeler</small><b>${s.solved}/25 soru</b></span></span><span><small>Deney soruları</small><b>${labCount}/30 soru</b></span><span class="miniFocus"><small>Final · 30 Aralık 2026</small><b>11.00 · 5 klasik soru</b></span><span class="miniLink">Performans →</span></a>
+ <div class="grid"><section><div class="row"><h2>Final provaları</h2><small>5 DENEME</small></div>${examList()}<a class="back" href="#/kaynaklar">Sorular nasıl seçildi? →</a></section>
+ <section><div class="row"><h2>Deneyler</h2><small>30 SORU</small></div>${labList()}
+ <a class="item paper focus sectionEnd" href="#/konular"><span class="grow"><b>Kısa konu tekrarları</b><small>Vektörlerden dönmeye 9 konu</small></span><span class="arr">Aç ↗</span></a></section></div>`
+}
+function question(title,source,body,solution,key,j){
+ return `<article id="q${j+1}"><span class="tag">${source}</span><h2>${j+1}. ${title}</h2><p>${body}</p>${fold('Açıklamalı çözüm',steps(solution))}${grade(key)}</article>`
+}
+function toolbar(keys){
+ return `<div class="tools"><div class="jump">${keys.map((key,j)=>`<a data-jump="q${j+1}" href="#q${j+1}" aria-label="${j+1}. soruya git" class="${marks[key]==='ok'?'good':marks[key]==='again'?'bad':''}">${j+1}</a>`).join('')}</div><span id="counter" aria-live="polite">${counter(keys)}</span></div>`
+}
+function counter(keys){
+ const s=status(keys)
+ return `${s.solved}/${s.total} çözüldü · ${s.reviewCount} tekrar`
+}
+function navEnd(url,text){
+ return `<div class="row back sectionEnd"><a data-jump="app" href="#app">↑ Başa dön</a><a href="#/${url}">${text} →</a></div>`
+}
+function labPage(i){
+ const d=labs[i], n=i+1
+ const bank=[['Klasik soru',...d.classic],...extra[i]]
+ const [title,source,problem,...answer]=exams[i][4]
+ return `<a class="back" href="#/deneyler">← Tüm deneyler</a><h1>${n}. ${d.title}</h1>
+ <div class="toc"><b>Deney ${n} · Föy s. ${d.page}</b><a href="#/deney/${n}/sorular">6 çözümlü deney sorusuna geç ↓</a><a href="#/deney/${n}/hesap">Örnek ölçüm ve rapor hesabı ↓</a><a href="#/deney/${n}/grafik">Grafikler ve kendini sına ↓</a><a href="${reports[i]}" target="_blank" rel="noopener">SAÜ rapor kâğıdı ↗</a></div>
+ ${note('Düzenek ve ölçüm mantığı',`<p>${d.setup}</p><aside>${d.law}</aside><small>${d.units}</small><p>${d.method}</p>`)}
+ <section id="hesap" class="box"><h2>Örnek ölçüm ve rapor hesabı</h2><p>Alıştırma verileriyle çözüm · ${i===3?'Eşit kütleli diskler':'g = 9,8 m/s² = 980 cm/s²'}</p>${table(d.table)}${steps(d.steps)}</section>
+ <section id="grafik" class="box"><h2>Grafik nasıl okunur?</h2><div class="plots">${d.graphs.map(graph).join('')}</div></section>
+ ${note('Kendini sına',`<p>${d.ask[0]}</p><div class="targets">${quizOrders[i].map(k=>`<button data-pick="${k}">${d.ask[k+1]}</button>`).join('')}</div><p role="status" id="feedback"></p>`)}
+ <section id="sorular"><h1>Deney ${n} · Olası sorular</h1><p>Önce kâğıtta çöz. Kullandığın bağıntıyı, birimleri ve sonuç yorumunu cevabınla karşılaştır. Son soru Deneme ${n} ile ortak.</p>
+ ${toolbar(labKeys(i))}
+ ${bank.map(([name,q,...a],j)=>question(name,'Örnek klasik · Deney '+n,q,a,labKeys(i)[j],j)).join('')}
+ ${question(title,'Deneme '+n+' · g = 9,8 m/s²',problem,answer,i+'-4',5)}</section>
+ ${navEnd(n<5?'deney/'+(n+1):'denemeler',n<5?'Sonraki deney':'Denemeler')}`
+}
+function examPage(i){
+ const n=i+1
+ return `<a class="back" href="#/denemeler">← Tüm denemeler</a><h1>Deneme ${n} · ${titles[i]}</h1>
+ <p>Önce kuvvetleri ve yönleri çiz. Yasayı yazıp neden kullanabildiğini açıkla. Sonucu birimiyle ver.</p>
+ <aside>Aksi belirtilmedikçe g = 10 m/s², deneylerde g = 9,8 m/s². Hava direncini ihmal et. İpler kütlesiz, esnemez ve kaymaz. Makara milleri sürtünmesizdir.</aside>
+ ${toolbar(examKeys(i))}
+ ${exams[i].map(([name,source,q,...a],j)=>question(name,source,q,a,i+'-'+j,j)).join('')}
+ <a class="back" href="#/deney/${n}/sorular">Deney ${n} sorularını çalış →</a>
+ ${navEnd(n<5?'deneme/'+(n+1):'performans',n<5?'Sonraki deneme':'Performans')}`
+}
+function performancePage(){
+ const pool=[...new Set([...allExamKeys,...allLabKeys])]
+ const s=status(pool)
+ const pending=pool.filter(key=>marks[key]==='again')
+ const charts=(items,keys,route)=>items.map((name,i)=>{
+ const {solved,total}=status(keys(i))
+ return `<a class="resultLine" href="#/${route}/${i+1}">${name}<div class="track"><i style="width:${100*solved/total}%"></i></div><span>${solved}/${total} ↗</span></a>`
+ }).join('')
+ const links=pending.map(key=>{
+ const lab=key.startsWith('lab')
+ const [i,j]=key.replace('lab','').split('-').map(Number)
+ const title=lab?(j===0?labs[i].classic[0]:extra[i][j-1][1]):exams[i][j][0]
+ return `<a class="item week" href="#/${lab?'deney':'deneme'}/${i+1}/q${j+1}"><span class="grow"><small>${lab?'Deney':'Deneme'} ${i+1} · Soru ${j+1}</small><b>${title}</b></span><span class="arr">↗</span></a>`
+ }).join('')
+ return `<h1>Performans</h1><p>Kendi işaretlemelerine göre ilerleme. Her denemenin deney sorusu iki bölümde de görünür ve genel toplamda bir kez sayılır.</p>
+ <div class="box split"><div class="donut" style="--d:${s.solved*2}%;--y:${(s.solved+s.reviewCount)*2}%"><div><strong>${s.solved}/50</strong><small>çözüldü</small></div></div><div class="legend"><p>Çözdüm <b>${s.solved}</b></p><p>Tekrar <b>${s.reviewCount}</b></p><p>Boş <b>${50-s.solved-s.reviewCount}</b></p></div></div>
+ ${note('Tekrar listem',links||'<p>Bir soruda “Tekrar et” seçeneğine dokunduğunda burada görünür.</p>')}
+ <div class="dashgrid">${note('Denemeler',charts(titles.map((_,i)=>'Deneme '+(i+1)),examKeys,'deneme'))}${note('Deney soruları',charts(labs.map((_,i)=>'Deney '+(i+1)),labKeys,'deney'))}</div>
+ <p class="muted">Aynı düğmeye tekrar dokunarak işareti kaldırabilirsin.</p>`
+}
+function indexPage(route){
+ if(route==='deneyler')return `<h1>Deneyler</h1><p>Her deneyde düzenek, örnek rapor hesabı, grafikler, mini test ve 6 açıklamalı klasik soru var.</p>${labList()}${note('Doğrudan sorulara geç',labs.map((d,i)=>`<a class="back questionLink" href="#/deney/${i+1}/sorular">${i+1}. ${d.title} →</a>`).join(''))}${common}`
+ if(route==='konular')return `<h1>Kısa konu tekrarları</h1><p>Bağıntıyı seç, hangi koşullarda geçerli olduğunu hatırla ve mini soruyu çöz.</p>`+review.map(([name,chapter],i)=>`<a class="item week" href="#/konu/${i+1}"><span class="num">${number(i+1)}</span><span class="grow"><b>${name}</b><small>${chapter}</small></span><span class="arr">→</span></a>`).join('')
+ if(route==='denemeler')return `<h1>Final provaları</h1><p>Her provada bir vize konusu, enerji, momentum ve dönme grubundan üç soru ve bir deney sorusu var. Önce kendin çöz, ardından açıklamaları aç.</p><br>${examList()}<a class="back" href="#/kaynaklar">Soru kaynakları →</a>`
+ if(route==='performans')return performancePage()
+ if(route==='kaynaklar')return sources
+ return home()
+}
+function topicPage(i){
+ const [name,section,idea,formula,detail,q,a]=review[i]
+ return `<a class="back" href="#/konular">← Kısa tekrar</a><h1>${name}</h1>${note(section,`<p>${idea}</p><aside>${formula}</aside><p>${detail}</p>`)}${note('Kendini sına',`<p>${q}</p>`+fold('Cevabı göster',`<p>${a}</p>`))}${navEnd(i<8?'konu/'+(i+2):'denemeler',i<8?'Sonraki konu':'Denemeler')}`
+}
+function render(){
+ const [,route='',num,anchor]=location.hash.split('/')
+ const index=Number(num)-1
+ const valid=Number.isInteger(index)&&index>=0
+ const lab=route==='deney'&&valid&&index<5
+ const exam=route==='deneme'&&valid&&index<5
+ const topic=route==='konu'&&valid&&index<9
+ const current=lab?'deneyler':exam?'denemeler':topic?'konular':route
+ document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.hash==='#/'+current))
+ const body=lab?labPage(index):exam?examPage(index):topic?topicPage(index):indexPage(route)
+ app.innerHTML=route?`<div class="narrow ${lab?'lesson':''}">${body}</div>`:body
+ document.title='Fizik I · '+(app.querySelector('h1')?.textContent||'Finale hazırlık')
+ if(anchor&&/^(sorular|hesap|grafik|q[1-6])$/.test(anchor)&&document.getElementById(anchor))document.getElementById(anchor).scrollIntoView()
+ else window.scrollTo(0,0)
+}
+app.addEventListener('click',event=>{
+ const button=event.target.closest('button,a')
+ if(!button)return
+ const {grade,pick,jump}=button.dataset
+ if(jump){
+  event.preventDefault()
+  document.getElementById(jump).scrollIntoView()
+  return
+ }
+ if(button.hash&&button.hash===location.hash){
+  event.preventDefault()
+  render()
+  return
+ }
+ if(pick!==undefined){
+  const lab=labs[Number(location.hash.split('/')[2])-1]
+  const feedback=document.getElementById('feedback')
+  const ok=pick==='0'
+  feedback.className='feedback '+(ok?'good':'bad')
+  feedback.textContent=(ok?'Doğru. ':'Doğru cevap '+lab.ask[1]+'. ')+lab.ask[4]
+  app.querySelectorAll('[data-pick]').forEach(b=>b.className=b===button?(ok?'good':'bad'):'')
+ }
+ if(grade){
+  const group=button.closest('[data-key]')
+  const key=group.dataset.key
+  if(marks[key]===grade)delete marks[key]
+  else marks[key]=grade
+  save()
+  group.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(marks[key]===b.dataset.grade)))
+  const keys=Array.from(app.querySelectorAll('[data-key]'),g=>g.dataset.key)
+  document.getElementById('counter').textContent=counter(keys)
+  app.querySelectorAll('.jump a').forEach((a,j)=>a.className=marks[keys[j]]==='ok'?'good':marks[keys[j]]==='again'?'bad':'')
+ }
+})
+window.addEventListener('hashchange',render)
+render()
+}
+physics()
+</script>
+</body>
+</html>
